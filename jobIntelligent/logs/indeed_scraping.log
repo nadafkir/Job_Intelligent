@@ -1,0 +1,772 @@
+2026-01-03 20:26:26,932 | INFO | patching driver executable C:\Users\AFKIR\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2026-01-03 20:26:30,500 | INFO | Mot-clé : data science
+2026-01-03 20:26:30,500 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+science&fromage=7&start=0
+2026-01-03 20:26:35,573 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+science&fromage=7&start=10
+2026-01-03 20:26:39,486 | INFO | 12 offres récupérées
+2026-01-03 20:26:42,488 | INFO | Mot-clé : scientifique des données
+2026-01-03 20:26:42,488 | INFO | Scraping : https://ma.indeed.com/jobs?q=scientifique+des+donn%C3%A9es&fromage=7&start=0
+2026-01-03 20:26:47,614 | INFO | Scraping : https://ma.indeed.com/jobs?q=scientifique+des+donn%C3%A9es&fromage=7&start=10
+2026-01-03 20:26:52,111 | INFO | 8 offres récupérées
+2026-01-03 20:26:55,125 | INFO | Mot-clé : analyse de données
+2026-01-03 20:26:55,125 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyse+de+donn%C3%A9es&fromage=7&start=0
+2026-01-03 20:26:59,767 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyse+de+donn%C3%A9es&fromage=7&start=10
+2026-01-03 20:27:04,033 | INFO | 27 offres récupérées
+2026-01-03 20:27:07,041 | INFO | Mot-clé : data analyst
+2026-01-03 20:27:07,042 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+analyst&fromage=7&start=0
+2026-01-03 20:27:11,124 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+analyst&fromage=7&start=10
+2026-01-03 20:27:14,935 | INFO | 10 offres récupérées
+2026-01-03 20:27:17,937 | INFO | Mot-clé : analyste data
+2026-01-03 20:27:17,937 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyste+data&fromage=7&start=0
+2026-01-03 20:27:22,658 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyste+data&fromage=7&start=10
+2026-01-03 20:27:26,612 | INFO | 10 offres récupérées
+2026-01-03 20:27:29,615 | INFO | Mot-clé : business data analyst
+2026-01-03 20:27:29,615 | INFO | Scraping : https://ma.indeed.com/jobs?q=business+data+analyst&fromage=7&start=0
+2026-01-03 20:27:33,002 | INFO | Scraping : https://ma.indeed.com/jobs?q=business+data+analyst&fromage=7&start=10
+2026-01-03 20:27:37,811 | INFO | 8 offres récupérées
+2026-01-03 20:27:40,812 | INFO | Mot-clé : BI analyst
+2026-01-03 20:27:40,813 | INFO | Scraping : https://ma.indeed.com/jobs?q=BI+analyst&fromage=7&start=0
+2026-01-03 20:27:45,111 | INFO | Scraping : https://ma.indeed.com/jobs?q=BI+analyst&fromage=7&start=10
+2026-01-03 20:27:49,751 | INFO | 4 offres récupérées
+2026-01-03 20:27:52,765 | INFO | Mot-clé : machine learning
+2026-01-03 20:27:52,765 | INFO | Scraping : https://ma.indeed.com/jobs?q=machine+learning&fromage=7&start=0
+2026-01-03 20:27:57,346 | INFO | Scraping : https://ma.indeed.com/jobs?q=machine+learning&fromage=7&start=10
+2026-01-03 20:28:01,580 | INFO | 12 offres récupérées
+2026-01-03 20:28:04,586 | INFO | Mot-clé : apprentissage automatique
+2026-01-03 20:28:04,586 | INFO | Scraping : https://ma.indeed.com/jobs?q=apprentissage+automatique&fromage=7&start=0
+2026-01-03 20:28:24,036 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:28:24,036 | INFO | Scraping : https://ma.indeed.com/jobs?q=apprentissage+automatique&fromage=7&start=10
+2026-01-03 20:28:43,549 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:28:43,549 | INFO | 0 offres récupérées
+2026-01-03 20:28:46,558 | INFO | Mot-clé : ML engineer
+2026-01-03 20:28:46,558 | INFO | Scraping : https://ma.indeed.com/jobs?q=ML+engineer&fromage=7&start=0
+2026-01-03 20:29:06,519 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:29:06,535 | INFO | Scraping : https://ma.indeed.com/jobs?q=ML+engineer&fromage=7&start=10
+2026-01-03 20:29:26,466 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:29:26,466 | INFO | 0 offres récupérées
+2026-01-03 20:29:29,467 | INFO | Mot-clé : intelligence artificielle
+2026-01-03 20:29:29,467 | INFO | Scraping : https://ma.indeed.com/jobs?q=intelligence+artificielle&fromage=7&start=0
+2026-01-03 20:29:34,728 | INFO | Scraping : https://ma.indeed.com/jobs?q=intelligence+artificielle&fromage=7&start=10
+2026-01-03 20:29:38,799 | INFO | 10 offres récupérées
+2026-01-03 20:29:41,806 | INFO | Mot-clé : AI engineer
+2026-01-03 20:29:41,806 | INFO | Scraping : https://ma.indeed.com/jobs?q=AI+engineer&fromage=7&start=0
+2026-01-03 20:29:47,112 | INFO | Scraping : https://ma.indeed.com/jobs?q=AI+engineer&fromage=7&start=10
+2026-01-03 20:29:52,385 | INFO | 14 offres récupérées
+2026-01-03 20:29:55,386 | INFO | Mot-clé : IA
+2026-01-03 20:29:55,386 | INFO | Scraping : https://ma.indeed.com/jobs?q=IA&fromage=7&start=0
+2026-01-03 20:29:59,486 | INFO | Scraping : https://ma.indeed.com/jobs?q=IA&fromage=7&start=10
+2026-01-03 20:30:05,096 | INFO | 30 offres récupérées
+2026-01-03 20:30:08,112 | INFO | Mot-clé : AI researcher
+2026-01-03 20:30:08,112 | INFO | Scraping : https://ma.indeed.com/jobs?q=AI+researcher&fromage=7&start=0
+2026-01-03 20:30:11,533 | INFO | Scraping : https://ma.indeed.com/jobs?q=AI+researcher&fromage=7&start=10
+2026-01-03 20:30:15,002 | INFO | 4 offres récupérées
+2026-01-03 20:30:18,005 | INFO | Mot-clé : analyse prédictive
+2026-01-03 20:30:18,005 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyse+pr%C3%A9dictive&fromage=7&start=0
+2026-01-03 20:30:21,830 | INFO | Scraping : https://ma.indeed.com/jobs?q=analyse+pr%C3%A9dictive&fromage=7&start=10
+2026-01-03 20:30:26,537 | INFO | 4 offres récupérées
+2026-01-03 20:30:29,538 | INFO | Mot-clé : prévision des données
+2026-01-03 20:30:29,538 | INFO | Scraping : https://ma.indeed.com/jobs?q=pr%C3%A9vision+des+donn%C3%A9es&fromage=7&start=0
+2026-01-03 20:30:33,893 | INFO | Scraping : https://ma.indeed.com/jobs?q=pr%C3%A9vision+des+donn%C3%A9es&fromage=7&start=10
+2026-01-03 20:30:38,378 | INFO | 8 offres récupérées
+2026-01-03 20:30:41,386 | INFO | Mot-clé : data mining
+2026-01-03 20:30:41,386 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+mining&fromage=7&start=0
+2026-01-03 20:31:01,227 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:31:01,228 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+mining&fromage=7&start=10
+2026-01-03 20:31:20,158 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:31:20,158 | INFO | 0 offres récupérées
+2026-01-03 20:31:23,163 | INFO | Mot-clé : exploration de données
+2026-01-03 20:31:23,163 | INFO | Scraping : https://ma.indeed.com/jobs?q=exploration+de+donn%C3%A9es&fromage=7&start=0
+2026-01-03 20:31:42,908 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:31:42,908 | INFO | Scraping : https://ma.indeed.com/jobs?q=exploration+de+donn%C3%A9es&fromage=7&start=10
+2026-01-03 20:32:01,846 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:32:01,846 | INFO | 0 offres récupérées
+2026-01-03 20:32:04,847 | INFO | Mot-clé : intern data science
+2026-01-03 20:32:04,849 | INFO | Scraping : https://ma.indeed.com/jobs?q=intern+data+science&fromage=7&start=0
+2026-01-03 20:32:08,579 | INFO | Scraping : https://ma.indeed.com/jobs?q=intern+data+science&fromage=7&start=10
+2026-01-03 20:32:12,238 | INFO | 4 offres récupérées
+2026-01-03 20:32:15,244 | INFO | Mot-clé : stagiaire data science
+2026-01-03 20:32:15,244 | INFO | Scraping : https://ma.indeed.com/jobs?q=stagiaire+data+science&fromage=7&start=0
+2026-01-03 20:32:33,482 | WARNING | Page protégée ou aucun résultat.
+2026-01-03 20:32:33,482 | INFO | Scraping : https://ma.indeed.com/jobs?q=stagiaire+data+science&fromage=7&start=10
+2026-01-03 20:32:37,261 | ERROR | Erreur pour 'stagiaire data science' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:32:40,267 | INFO | Mot-clé : junior data analyst
+2026-01-03 20:32:40,267 | INFO | Scraping : https://ma.indeed.com/jobs?q=junior+data+analyst&fromage=7&start=0
+2026-01-03 20:32:43,222 | ERROR | Erreur pour 'junior data analyst' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:32:46,233 | INFO | Mot-clé : software developer
+2026-01-03 20:32:46,233 | INFO | Scraping : https://ma.indeed.com/jobs?q=software+developer&fromage=7&start=0
+2026-01-03 20:32:50,315 | INFO | Scraping : https://ma.indeed.com/jobs?q=software+developer&fromage=7&start=10
+2026-01-03 20:32:54,252 | INFO | 22 offres récupérées
+2026-01-03 20:32:57,262 | INFO | Mot-clé : développeur logiciel
+2026-01-03 20:32:57,262 | INFO | Scraping : https://ma.indeed.com/jobs?q=d%C3%A9veloppeur+logiciel&fromage=7&start=0
+2026-01-03 20:33:00,949 | ERROR | Erreur pour 'développeur logiciel' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:03,950 | INFO | Mot-clé : programmation
+2026-01-03 20:33:03,950 | INFO | Scraping : https://ma.indeed.com/jobs?q=programmation&fromage=7&start=0
+2026-01-03 20:33:07,259 | ERROR | Erreur pour 'programmation' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:10,261 | INFO | Mot-clé : coding
+2026-01-03 20:33:10,261 | INFO | Scraping : https://ma.indeed.com/jobs?q=coding&fromage=7&start=0
+2026-01-03 20:33:13,987 | ERROR | Erreur pour 'coding' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:16,992 | INFO | Mot-clé : web development
+2026-01-03 20:33:16,992 | INFO | Scraping : https://ma.indeed.com/jobs?q=web+development&fromage=7&start=0
+2026-01-03 20:33:20,536 | ERROR | Erreur pour 'web development' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:23,537 | INFO | Mot-clé : développement web
+2026-01-03 20:33:23,537 | INFO | Scraping : https://ma.indeed.com/jobs?q=d%C3%A9veloppement+web&fromage=7&start=0
+2026-01-03 20:33:27,567 | ERROR | Erreur pour 'développement web' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:30,569 | INFO | Mot-clé : frontend
+2026-01-03 20:33:30,569 | INFO | Scraping : https://ma.indeed.com/jobs?q=frontend&fromage=7&start=0
+2026-01-03 20:33:34,152 | ERROR | Erreur pour 'frontend' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:37,155 | INFO | Mot-clé : backend
+2026-01-03 20:33:37,155 | INFO | Scraping : https://ma.indeed.com/jobs?q=backend&fromage=7&start=0
+2026-01-03 20:33:40,863 | ERROR | Erreur pour 'backend' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:43,875 | INFO | Mot-clé : full stack
+2026-01-03 20:33:43,875 | INFO | Scraping : https://ma.indeed.com/jobs?q=full+stack&fromage=7&start=0
+2026-01-03 20:33:47,777 | ERROR | Erreur pour 'full stack' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:50,777 | INFO | Mot-clé : fullstack
+2026-01-03 20:33:50,777 | INFO | Scraping : https://ma.indeed.com/jobs?q=fullstack&fromage=7&start=0
+2026-01-03 20:33:54,971 | ERROR | Erreur pour 'fullstack' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:33:57,974 | INFO | Mot-clé : devops
+2026-01-03 20:33:57,974 | INFO | Scraping : https://ma.indeed.com/jobs?q=devops&fromage=7&start=0
+2026-01-03 20:34:01,986 | ERROR | Erreur pour 'devops' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:04,994 | INFO | Mot-clé : cloud engineer
+2026-01-03 20:34:04,994 | INFO | Scraping : https://ma.indeed.com/jobs?q=cloud+engineer&fromage=7&start=0
+2026-01-03 20:34:08,663 | ERROR | Erreur pour 'cloud engineer' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:11,670 | INFO | Mot-clé : ingénieur cloud
+2026-01-03 20:34:11,671 | INFO | Scraping : https://ma.indeed.com/jobs?q=ing%C3%A9nieur+cloud&fromage=7&start=0
+2026-01-03 20:34:15,451 | ERROR | Erreur pour 'ingénieur cloud' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:18,454 | INFO | Mot-clé : python developer
+2026-01-03 20:34:18,454 | INFO | Scraping : https://ma.indeed.com/jobs?q=python+developer&fromage=7&start=0
+2026-01-03 20:34:23,155 | ERROR | Erreur pour 'python developer' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:26,156 | INFO | Mot-clé : java developer
+2026-01-03 20:34:26,156 | INFO | Scraping : https://ma.indeed.com/jobs?q=java+developer&fromage=7&start=0
+2026-01-03 20:34:28,848 | ERROR | Erreur pour 'java developer' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:31,851 | INFO | Mot-clé : JavaScript dev
+2026-01-03 20:34:31,851 | INFO | Scraping : https://ma.indeed.com/jobs?q=JavaScript+dev&fromage=7&start=0
+2026-01-03 20:34:36,167 | ERROR | Erreur pour 'JavaScript dev' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:39,174 | INFO | Mot-clé : C++ engineer
+2026-01-03 20:34:39,174 | INFO | Scraping : https://ma.indeed.com/jobs?q=C%2B%2B+engineer&fromage=7&start=0
+2026-01-03 20:34:41,890 | ERROR | Erreur pour 'C++ engineer' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:44,892 | INFO | Mot-clé : automation
+2026-01-03 20:34:44,892 | INFO | Scraping : https://ma.indeed.com/jobs?q=automation&fromage=7&start=0
+2026-01-03 20:34:49,080 | ERROR | Erreur pour 'automation' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:52,085 | INFO | Mot-clé : scripts
+2026-01-03 20:34:52,086 | INFO | Scraping : https://ma.indeed.com/jobs?q=scripts&fromage=7&start=0
+2026-01-03 20:34:55,205 | ERROR | Erreur pour 'scripts' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:34:58,211 | INFO | Mot-clé : gestion de projets IT
+2026-01-03 20:34:58,211 | INFO | Scraping : https://ma.indeed.com/jobs?q=gestion+de+projets+IT&fromage=7&start=0
+2026-01-03 20:35:02,470 | ERROR | Erreur pour 'gestion de projets IT' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:35:05,471 | INFO | Mot-clé : IT project management
+2026-01-03 20:35:05,471 | INFO | Scraping : https://ma.indeed.com/jobs?q=IT+project+management&fromage=7&start=0
+2026-01-03 20:35:09,705 | ERROR | Erreur pour 'IT project management' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:35:12,711 | INFO | Mot-clé : remote developer
+2026-01-03 20:35:12,711 | INFO | Scraping : https://ma.indeed.com/jobs?q=remote+developer&fromage=7&start=0
+2026-01-03 20:35:17,216 | ERROR | Erreur pour 'remote developer' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:35:20,217 | INFO | Mot-clé : télétravail développeur
+2026-01-03 20:35:20,217 | INFO | Scraping : https://ma.indeed.com/jobs?q=t%C3%A9l%C3%A9travail+d%C3%A9veloppeur&fromage=7&start=0
+2026-01-03 20:35:22,913 | ERROR | Erreur pour 'télétravail développeur' : Message: move target out of bounds
+  (Session info: chrome=143.0.7499.170)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x3c12d3
+	0x3c1314
+	0x1ae52b
+	0x245f21
+	0x21b4ec
+	0x23db13
+	0x21b2e6
+	0x1ed321
+	0x1ee1d4
+	0x615314
+	0x6108cb
+	0x62d1aa
+	0x3db1d8
+	0x3e31dd
+	0x3c95d8
+	0x3c9799
+	0x3b3b28
+	0x76845d49
+	0x7756d5db
+	0x7756d561
+	0
+
+2026-01-03 20:35:25,925 | INFO | Fichier sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\indeed_extraction_20260103_203525.json
+2026-01-03 20:35:25,925 | INFO | Extraction terminée avec succès
+2026-01-04 17:38:11,258 | INFO | patching driver executable C:\Users\AFKIR\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+2026-01-04 17:38:16,141 | INFO | ======================================================================
+2026-01-04 17:38:16,142 | INFO | 📅 EXTRACTION INDEED - 2026-01-04 17:38:16
+2026-01-04 17:38:16,142 | INFO | ======================================================================
+2026-01-04 17:38:16,143 | INFO | Mot-clé : data science
+2026-01-04 17:38:16,143 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+science&fromage=7&start=0
+2026-01-04 17:38:20,935 | INFO | Scraping : https://ma.indeed.com/jobs?q=data+science&fromage=7&start=10

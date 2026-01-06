@@ -1,0 +1,1173 @@
+2026-01-03 15:00:18,495 | INFO | ⚡ Logging initialisé, les logs seront écrits dans le fichier et affichés à l'écran
+2026-01-03 15:00:18,495 | INFO | ⚡ Aucun checkpoint trouvé, démarrage depuis zéro
+2026-01-03 15:00:18,495 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=1
+2026-01-03 15:00:20,038 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=2
+2026-01-03 15:00:21,456 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=3
+2026-01-03 15:00:21,850 | INFO | ✅ 14 offres trouvées pour 'data science'
+2026-01-03 15:00:21,850 | INFO | 📑 Extraction → Senior Data Scientist | Casablanca (Maroc)
+2026-01-03 15:00:22,347 | INFO | ✅ Offre extraite: Senior Data Scientist | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:22,348 | INFO |    Missions: 10 items
+2026-01-03 15:00:22,348 | INFO |    Qualifications: 5 items
+2026-01-03 15:00:22,348 | INFO |    Compétences tech: 7 items
+2026-01-03 15:00:22,849 | INFO | 📑 Extraction → Data Scientist | Casablanca (Maroc)
+2026-01-03 15:00:23,283 | INFO | ✅ Offre extraite: Data Scientist | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:23,283 | INFO |    Missions: 10 items
+2026-01-03 15:00:23,283 | INFO |    Qualifications: 5 items
+2026-01-03 15:00:23,285 | INFO |    Compétences tech: 7 items
+2026-01-03 15:00:23,786 | INFO | 📑 Extraction → HPC System Administrator | Benguerir (Maroc)
+2026-01-03 15:00:24,208 | INFO | ✅ Offre extraite: HPC System Administrator | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:24,208 | INFO |    Missions: 0 items
+2026-01-03 15:00:24,208 | INFO |    Qualifications: 11 items
+2026-01-03 15:00:24,208 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:24,709 | INFO | 📑 Extraction → Data Scientist Angolphone (H/F) | Rabat (Maroc)
+2026-01-03 15:00:25,123 | INFO | ✅ Offre extraite: Data Scientist Angolphone (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:25,123 | INFO |    Missions: 0 items
+2026-01-03 15:00:25,123 | INFO |    Qualifications: 8 items
+2026-01-03 15:00:25,123 | INFO |    Compétences tech: 10 items
+2026-01-03 15:00:25,631 | INFO | 📑 Extraction → Data Scientist Angolphone (H/F) | Rabat (Maroc)
+2026-01-03 15:00:26,033 | INFO | ✅ Offre extraite: Data Scientist Angolphone (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:26,033 | INFO |    Missions: 0 items
+2026-01-03 15:00:26,033 | INFO |    Qualifications: 8 items
+2026-01-03 15:00:26,033 | INFO |    Compétences tech: 10 items
+2026-01-03 15:00:26,549 | INFO | 📑 Extraction → Full stack developer | Benguerir (Maroc)
+2026-01-03 15:00:26,998 | INFO | ✅ Offre extraite: Full stack developer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:26,999 | INFO |    Missions: 0 items
+2026-01-03 15:00:26,999 | INFO |    Qualifications: 9 items
+2026-01-03 15:00:26,999 | INFO |    Compétences tech: 6 items
+2026-01-03 15:00:27,501 | INFO | 📑 Extraction → Data Analyst H/F | Rabat (Maroc)
+2026-01-03 15:00:27,963 | INFO | ✅ Offre extraite: Data Analyst H/F | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:27,963 | INFO |    Missions: 0 items
+2026-01-03 15:00:27,963 | INFO |    Qualifications: 5 items
+2026-01-03 15:00:27,963 | INFO |    Compétences tech: 4 items
+2026-01-03 15:00:28,464 | INFO | 📑 Extraction → Data Analyste | Rabat (Maroc)
+2026-01-03 15:00:28,831 | INFO | ✅ Offre extraite: Data Analyste | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:28,831 | INFO |    Missions: 0 items
+2026-01-03 15:00:28,831 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:28,831 | INFO |    Compétences tech: 3 items
+2026-01-03 15:00:29,345 | INFO | 📑 Extraction → VA Programmer | Rabat (Maroc)
+2026-01-03 15:00:29,711 | INFO | ✅ Offre extraite: VA Programmer | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:29,711 | INFO |    Missions: 0 items
+2026-01-03 15:00:29,713 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:29,713 | INFO |    Compétences tech: 7 items
+2026-01-03 15:00:30,214 | INFO | 📑 Extraction → Stagiaire en Data Science (H/F) | Rabat (Maroc)
+2026-01-03 15:00:30,584 | INFO | ✅ Offre extraite: Stagiaire en Data Science (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:30,584 | INFO |    Missions: 0 items
+2026-01-03 15:00:30,589 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:30,589 | INFO |    Compétences tech: 3 items
+2026-01-03 15:00:31,090 | INFO | 📑 Extraction → Employability Data Analyst | Benguerir (Maroc)
+2026-01-03 15:00:31,522 | INFO | ✅ Offre extraite: Employability Data Analyst | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:31,522 | INFO |    Missions: 7 items
+2026-01-03 15:00:31,522 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:31,522 | INFO |    Compétences tech: 4 items
+2026-01-03 15:00:32,025 | INFO | 📑 Extraction → Research Assistant in Economic & Econometric Analysis of Water Use & Management | Benguerir (Maroc)
+2026-01-03 15:00:32,485 | INFO | ✅ Offre extraite: Research Assistant in Economic & Econometric Analysis of Water Use & Management | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:32,485 | INFO |    Missions: 0 items
+2026-01-03 15:00:32,485 | INFO |    Qualifications: 3 items
+2026-01-03 15:00:32,485 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:32,996 | INFO | 📑 Extraction → Research Assistant on some economic trends in water use and management. | Benguerir (Maroc)
+2026-01-03 15:00:33,420 | INFO | ✅ Offre extraite: Research Assistant on some economic trends in water use and management. | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:33,420 | INFO |    Missions: 0 items
+2026-01-03 15:00:33,420 | INFO |    Qualifications: 3 items
+2026-01-03 15:00:33,420 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:33,924 | INFO | 📑 Extraction → Ingénieur AI | Casablanca (Maroc)
+2026-01-03 15:00:34,331 | INFO | ✅ Offre extraite: Ingénieur AI | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:34,331 | INFO |    Missions: 0 items
+2026-01-03 15:00:34,331 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:34,331 | INFO |    Compétences tech: 3 items
+2026-01-03 15:00:34,836 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=1
+2026-01-03 15:00:36,271 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=2
+2026-01-03 15:00:37,699 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=3
+2026-01-03 15:00:39,140 | INFO | 📄 Page 4 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=4
+2026-01-03 15:00:40,590 | INFO | 📄 Page 5 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=5
+2026-01-03 15:00:42,040 | INFO | 📄 Page 6 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=6
+2026-01-03 15:00:43,495 | INFO | 📄 Page 7 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=7
+2026-01-03 15:00:44,909 | INFO | 📄 Page 8 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyse+de+données&p=8
+2026-01-03 15:00:45,363 | INFO | ✅ 65 offres trouvées pour 'analyse de données'
+2026-01-03 15:00:45,363 | INFO | 📑 Extraction → Stage PFE – Génie Industriel LAAYOUN | Laâyoune (Maroc)
+2026-01-03 15:00:45,740 | INFO | ✅ Offre extraite: Stage PFE – Génie Industriel LAAYOUN | Laâyoune (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:45,740 | INFO |    Missions: 0 items
+2026-01-03 15:00:45,740 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:45,740 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:46,253 | INFO | 📑 Extraction → Approvisionneur H/F | Rabat (Maroc)
+2026-01-03 15:00:46,652 | INFO | ✅ Offre extraite: Approvisionneur H/F | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:46,652 | INFO |    Missions: 0 items
+2026-01-03 15:00:46,652 | INFO |    Qualifications: 8 items
+2026-01-03 15:00:46,652 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:47,156 | INFO | 📑 Extraction → Chargé(e) de supervision OBC & sécurité transport | Casablanca (Maroc)
+2026-01-03 15:00:47,568 | INFO | ✅ Offre extraite: Chargé(e) de supervision OBC & sécurité transport | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:47,568 | INFO |    Missions: 8 items
+2026-01-03 15:00:47,568 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:47,568 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:48,071 | INFO | 📑 Extraction → Comptable Groupe (H/F) | Casablanca (Maroc)
+2026-01-03 15:00:48,433 | INFO | ✅ Offre extraite: Comptable Groupe (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:48,433 | INFO |    Missions: 0 items
+2026-01-03 15:00:48,433 | INFO |    Qualifications: 6 items
+2026-01-03 15:00:48,433 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:48,939 | INFO | 📑 Extraction → Responsable Achat Import (H/F) | Casablanca (Maroc)
+2026-01-03 15:00:49,333 | INFO | ✅ Offre extraite: Responsable Achat Import (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:49,333 | INFO |    Missions: 0 items
+2026-01-03 15:00:49,333 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:49,333 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:49,836 | INFO | 📑 Extraction → Finance Business Partner | Casablanca (Maroc)
+2026-01-03 15:00:50,220 | INFO | ✅ Offre extraite: Finance Business Partner | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:50,220 | INFO |    Missions: 0 items
+2026-01-03 15:00:50,220 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:50,220 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:50,727 | INFO | 📑 Extraction → Responsable d'exploitation informatique | Casablanca (Maroc)
+2026-01-03 15:00:51,117 | INFO | ✅ Offre extraite: Responsable d'exploitation informatique | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:51,117 | INFO |    Missions: 0 items
+2026-01-03 15:00:51,117 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:51,117 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:51,619 | INFO | 📑 Extraction → Ingénieur DevOps Sénior (H/F) | Casablanca (Maroc)
+2026-01-03 15:00:51,997 | INFO | ✅ Offre extraite: Ingénieur DevOps Sénior (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:51,997 | INFO |    Missions: 0 items
+2026-01-03 15:00:51,997 | INFO |    Qualifications: 3 items
+2026-01-03 15:00:51,997 | INFO |    Compétences tech: 8 items
+2026-01-03 15:00:52,502 | INFO | 📑 Extraction → Ingénieure/Ingénieur de développement Java /Angular (H/F) | Casablanca / Rabat (Maroc)
+2026-01-03 15:00:52,924 | INFO | ✅ Offre extraite: Ingénieure/Ingénieur de développement Java /Angular (H/F) | Casablanca / Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:52,924 | INFO |    Missions: 0 items
+2026-01-03 15:00:52,924 | INFO |    Qualifications: 7 items
+2026-01-03 15:00:52,926 | INFO |    Compétences tech: 8 items
+2026-01-03 15:00:53,427 | INFO | 📑 Extraction → Network Engineer | Benguerir (Maroc)
+2026-01-03 15:00:53,849 | INFO | ✅ Offre extraite: Network Engineer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:53,849 | INFO |    Missions: 0 items
+2026-01-03 15:00:53,850 | INFO |    Qualifications: 3 items
+2026-01-03 15:00:53,850 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:54,350 | INFO | 📑 Extraction → Technicien(ne) SIG / Développement Rural | Salé, Technopolis (Maroc)
+2026-01-03 15:00:54,715 | INFO | ✅ Offre extraite: Technicien(ne) SIG / Développement Rural | Salé, Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:54,715 | INFO |    Missions: 0 items
+2026-01-03 15:00:54,716 | INFO |    Qualifications: 9 items
+2026-01-03 15:00:54,716 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:55,216 | INFO | 📑 Extraction → Ingénieur d’études en Assainissement et drainage d'ouvrage linéaire | Salé, Technopolis (Maroc)
+2026-01-03 15:00:55,595 | INFO | ✅ Offre extraite: Ingénieur d’études en Assainissement et drainage d'ouvrage linéaire | Salé, Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:55,595 | INFO |    Missions: 0 items
+2026-01-03 15:00:55,595 | INFO |    Qualifications: 9 items
+2026-01-03 15:00:55,595 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:56,100 | INFO | 📑 Extraction → Approvisionneur | Skhirat (Maroc)
+2026-01-03 15:00:56,483 | INFO | ✅ Offre extraite: Approvisionneur | Skhirat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:56,483 | INFO |    Missions: 0 items
+2026-01-03 15:00:56,484 | INFO |    Qualifications: 2 items
+2026-01-03 15:00:56,484 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:56,985 | INFO | 📑 Extraction → Finance Business Partner | Skhirat (Maroc)
+2026-01-03 15:00:57,361 | INFO | ✅ Offre extraite: Finance Business Partner | Skhirat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:57,361 | INFO |    Missions: 0 items
+2026-01-03 15:00:57,361 | INFO |    Qualifications: 4 items
+2026-01-03 15:00:57,361 | INFO |    Compétences tech: 0 items
+2026-01-03 15:00:57,862 | INFO | 📑 Extraction → Sénior Ingénieur Assurance & Qualité | Casablanca (Maroc)
+2026-01-03 15:00:58,248 | INFO | ✅ Offre extraite: Sénior Ingénieur Assurance & Qualité | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:58,253 | INFO |    Missions: 0 items
+2026-01-03 15:00:58,253 | INFO |    Qualifications: 0 items
+2026-01-03 15:00:58,253 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:58,754 | INFO | 📑 Extraction → Stage PFE – Ingénieur spécialisé en Matériaux | Casablanca (Maroc)
+2026-01-03 15:00:59,169 | INFO | ✅ Offre extraite: Stage PFE – Ingénieur spécialisé en Matériaux | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:00:59,169 | INFO |    Missions: 0 items
+2026-01-03 15:00:59,169 | INFO |    Qualifications: 9 items
+2026-01-03 15:00:59,169 | INFO |    Compétences tech: 1 items
+2026-01-03 15:00:59,675 | INFO | 📑 Extraction → Superviseur - H/F | Dakar (Sénégal)
+2026-01-03 15:01:00,049 | INFO | ✅ Offre extraite: Superviseur - H/F | Dakar (Sénégal) (Checkpoint sauvegardé)
+2026-01-03 15:01:00,049 | INFO |    Missions: 0 items
+2026-01-03 15:01:00,049 | INFO |    Qualifications: 6 items
+2026-01-03 15:01:00,049 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:00,551 | INFO | 📑 Extraction → Responsable Pilotage ESG | Casablanca (Maroc)
+2026-01-03 15:01:00,952 | INFO | ✅ Offre extraite: Responsable Pilotage ESG | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:00,952 | INFO |    Missions: 0 items
+2026-01-03 15:01:00,952 | INFO |    Qualifications: 6 items
+2026-01-03 15:01:00,952 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:01,455 | INFO | 📑 Extraction → Agent de support technique / Helpdesk à distance parfaitement bilingue FR/UK (H/F) | Casablanca (Maroc)
+2026-01-03 15:01:01,860 | INFO | ✅ Offre extraite: Agent de support technique / Helpdesk à distance parfaitement bilingue FR/UK (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:01,870 | INFO |    Missions: 0 items
+2026-01-03 15:01:01,870 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:01,871 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:02,373 | INFO | 📑 Extraction → Payroll & HR Report Sr Specialist | Kénitra (Maroc)
+2026-01-03 15:01:02,873 | INFO | ✅ Offre extraite: Payroll & HR Report Sr Specialist | Kénitra (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:02,873 | INFO |    Missions: 0 items
+2026-01-03 15:01:02,873 | INFO |    Qualifications: 8 items
+2026-01-03 15:01:02,873 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:03,378 | INFO | 📑 Extraction → Team Manager  Bilingual (fr/en) | Casablanca (Maroc)
+2026-01-03 15:01:03,826 | INFO | ✅ Offre extraite: Team Manager  Bilingual (fr/en) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:03,827 | INFO |    Missions: 0 items
+2026-01-03 15:01:03,827 | INFO |    Qualifications: 10 items
+2026-01-03 15:01:03,827 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:04,327 | INFO | 📑 Extraction → Ingénieur de production DevOps (H/F) | Casablanca (Maroc)
+2026-01-03 15:01:04,722 | INFO | ✅ Offre extraite: Ingénieur de production DevOps (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:04,722 | INFO |    Missions: 0 items
+2026-01-03 15:01:04,722 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:04,722 | INFO |    Compétences tech: 8 items
+2026-01-03 15:01:05,223 | INFO | 📑 Extraction → Coordinateur Paie | Nouaceur (Maroc)
+2026-01-03 15:01:05,704 | INFO | ✅ Offre extraite: Coordinateur Paie | Nouaceur (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:05,704 | INFO |    Missions: 0 items
+2026-01-03 15:01:05,704 | INFO |    Qualifications: 7 items
+2026-01-03 15:01:05,704 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:06,208 | INFO | 📑 Extraction → Ingénieur(e) en Économie des Transports | Sala al Jadida (Maroc)
+2026-01-03 15:01:06,633 | INFO | ✅ Offre extraite: Ingénieur(e) en Économie des Transports | Sala al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:06,634 | INFO |    Missions: 0 items
+2026-01-03 15:01:06,634 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:06,634 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:07,135 | INFO | 📑 Extraction → Chef de Projet Financier Transverse  SAP S4/ HANA (H/F) | Rabat (Maroc)
+2026-01-03 15:01:07,548 | INFO | ✅ Offre extraite: Chef de Projet Financier Transverse  SAP S4/ HANA (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:07,548 | INFO |    Missions: 0 items
+2026-01-03 15:01:07,548 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:07,549 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:08,050 | INFO | 📑 Extraction → Comptable (H/F) | Rabat (Maroc)
+2026-01-03 15:01:08,455 | INFO | ✅ Offre extraite: Comptable (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:08,455 | INFO |    Missions: 0 items
+2026-01-03 15:01:08,455 | INFO |    Qualifications: 11 items
+2026-01-03 15:01:08,455 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:08,957 | INFO | 📑 Extraction → Ingénieur Intégration / EAI (H/F) | Rabat (Maroc)
+2026-01-03 15:01:09,353 | INFO | ✅ Offre extraite: Ingénieur Intégration / EAI (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:09,353 | INFO |    Missions: 0 items
+2026-01-03 15:01:09,353 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:09,354 | INFO |    Compétences tech: 5 items
+2026-01-03 15:01:09,855 | INFO | 📑 Extraction → Chargé du Marketing Digital (H/F) | Rabat (Maroc)
+2026-01-03 15:01:10,301 | INFO | ✅ Offre extraite: Chargé du Marketing Digital (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:10,301 | INFO |    Missions: 0 items
+2026-01-03 15:01:10,301 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:10,301 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:10,804 | INFO | 📑 Extraction → Ingénieur Junior en Supply chain | Fès (Maroc)
+2026-01-03 15:01:11,200 | INFO | ✅ Offre extraite: Ingénieur Junior en Supply chain | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:11,200 | INFO |    Missions: 0 items
+2026-01-03 15:01:11,200 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:11,200 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:11,708 | INFO | 📑 Extraction → Ingénieur Mécatronique Junior | Fès (Maroc)
+2026-01-03 15:01:12,133 | INFO | ✅ Offre extraite: Ingénieur Mécatronique Junior | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:12,133 | INFO |    Missions: 0 items
+2026-01-03 15:01:12,133 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:12,133 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:12,642 | INFO | 📑 Extraction → SERVICE OPERATION MANAGER -SERVICE DESK BILINGUE | Casablanca (Maroc)
+2026-01-03 15:01:13,045 | INFO | ✅ Offre extraite: SERVICE OPERATION MANAGER -SERVICE DESK BILINGUE | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:13,045 | INFO |    Missions: 0 items
+2026-01-03 15:01:13,046 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:13,046 | INFO |    Compétences tech: 3 items
+2026-01-03 15:01:13,548 | INFO | 📑 Extraction → Stage PFE – Génie Industriel EL JORF / EL JADIDA | El Jadida (Maroc)
+2026-01-03 15:01:13,924 | INFO | ✅ Offre extraite: Stage PFE – Génie Industriel EL JORF / EL JADIDA | El Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:13,924 | INFO |    Missions: 0 items
+2026-01-03 15:01:13,924 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:13,925 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:14,426 | INFO | 📑 Extraction → Stage PFE – Génie Industriel | Casablanca (Maroc)
+2026-01-03 15:01:14,798 | INFO | ✅ Offre extraite: Stage PFE – Génie Industriel | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:14,798 | INFO |    Missions: 0 items
+2026-01-03 15:01:14,798 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:14,798 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:15,302 | INFO | 📑 Extraction → Pilote documentation H/F | Fès (Maroc)
+2026-01-03 15:01:15,750 | INFO | ✅ Offre extraite: Pilote documentation H/F | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:15,750 | INFO |    Missions: 0 items
+2026-01-03 15:01:15,750 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:15,750 | INFO |    Compétences tech: 3 items
+2026-01-03 15:01:16,252 | INFO | 📑 Extraction → Project Management Partner | Benguerir (Maroc)
+2026-01-03 15:01:16,689 | INFO | ✅ Offre extraite: Project Management Partner | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:16,689 | INFO |    Missions: 13 items
+2026-01-03 15:01:16,689 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:16,689 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:17,195 | INFO | 📑 Extraction → Pilote de Documentation Technique TCS (Diversité Véhicule) H/F | Fès (Maroc)
+2026-01-03 15:01:17,614 | INFO | ✅ Offre extraite: Pilote de Documentation Technique TCS (Diversité Véhicule) H/F | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:17,615 | INFO |    Missions: 0 items
+2026-01-03 15:01:17,615 | INFO |    Qualifications: 7 items
+2026-01-03 15:01:17,615 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:18,116 | INFO | 📑 Extraction → Web Marketer | Casablanca (Maroc)
+2026-01-03 15:01:18,502 | INFO | ✅ Offre extraite: Web Marketer | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:18,502 | INFO |    Missions: 0 items
+2026-01-03 15:01:18,502 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:18,502 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:19,015 | INFO | 📑 Extraction → Pharmacien(ne) Chargé(e) de Validation | Ain Aouda (Maroc)
+2026-01-03 15:01:19,415 | INFO | ✅ Offre extraite: Pharmacien(ne) Chargé(e) de Validation | Ain Aouda (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:19,416 | INFO |    Missions: 0 items
+2026-01-03 15:01:19,416 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:19,416 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:19,928 | INFO | 📑 Extraction → Gestionnaire Technique | CASABLANCA (Maroc)
+2026-01-03 15:01:20,331 | INFO | ✅ Offre extraite: Gestionnaire Technique | CASABLANCA (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:20,331 | INFO |    Missions: 0 items
+2026-01-03 15:01:20,331 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:20,331 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:20,840 | INFO | 📑 Extraction → Chargé Unité Documentation | Benguerir (Maroc)
+2026-01-03 15:01:21,238 | INFO | ✅ Offre extraite: Chargé Unité Documentation | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:21,238 | INFO |    Missions: 0 items
+2026-01-03 15:01:21,238 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:21,238 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:21,746 | INFO | 📑 Extraction → Responsable de site  (Secteur Automobile) | El Jadida (Maroc)
+2026-01-03 15:01:22,145 | INFO | ✅ Offre extraite: Responsable de site  (Secteur Automobile) | El Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:22,145 | INFO |    Missions: 0 items
+2026-01-03 15:01:22,145 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:22,145 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:22,647 | INFO | 📑 Extraction → Ingénieur support PHP (F/H) | Casablanca (Maroc)
+2026-01-03 15:01:23,096 | INFO | ✅ Offre extraite: Ingénieur support PHP (F/H) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:23,096 | INFO |    Missions: 0 items
+2026-01-03 15:01:23,096 | INFO |    Qualifications: 9 items
+2026-01-03 15:01:23,096 | INFO |    Compétences tech: 4 items
+2026-01-03 15:01:23,599 | INFO | 📑 Extraction → Responsable Marketing et Communication | Casablanca (Maroc)
+2026-01-03 15:01:23,987 | INFO | ✅ Offre extraite: Responsable Marketing et Communication | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:23,987 | INFO |    Missions: 0 items
+2026-01-03 15:01:23,987 | INFO |    Qualifications: 8 items
+2026-01-03 15:01:23,987 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:24,500 | INFO | 📑 Extraction → Brand Manager | Casablanca (Maroc)
+2026-01-03 15:01:24,877 | INFO | ✅ Offre extraite: Brand Manager | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:24,879 | INFO |    Missions: 0 items
+2026-01-03 15:01:24,879 | INFO |    Qualifications: 5 items
+2026-01-03 15:01:24,879 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:25,380 | INFO | 📑 Extraction → Consultant Junior Audit des Systèmes d'Information | Casablanca (Maroc)
+2026-01-03 15:01:25,799 | INFO | ✅ Offre extraite: Consultant Junior Audit des Systèmes d'Information | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:25,799 | INFO |    Missions: 0 items
+2026-01-03 15:01:25,799 | INFO |    Qualifications: 10 items
+2026-01-03 15:01:25,799 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:26,305 | INFO | 📑 Extraction → Chargé de Projet IT/BF | Rabat (Maroc)
+2026-01-03 15:01:26,689 | INFO | ✅ Offre extraite: Chargé de Projet IT/BF | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:26,689 | INFO |    Missions: 0 items
+2026-01-03 15:01:26,689 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:26,689 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:27,205 | INFO | 📑 Extraction → Contrôleur de gestion Senior | Casablanca (Maroc)
+2026-01-03 15:01:27,580 | INFO | ✅ Offre extraite: Contrôleur de gestion Senior | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:27,580 | INFO |    Missions: 0 items
+2026-01-03 15:01:27,580 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:27,580 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:28,083 | INFO | 📑 Extraction → Pilote Systeme Freinage | Casablanca (Maroc)
+2026-01-03 15:01:28,465 | INFO | ✅ Offre extraite: Pilote Systeme Freinage | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:28,467 | INFO |    Missions: 0 items
+2026-01-03 15:01:28,467 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:28,467 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:28,969 | INFO | 📑 Extraction → Ingénieur QA Environnement .NET | Casablanca (Maroc)
+2026-01-03 15:01:29,345 | INFO | ✅ Offre extraite: Ingénieur QA Environnement .NET | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:29,345 | INFO |    Missions: 0 items
+2026-01-03 15:01:29,345 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:29,346 | INFO |    Compétences tech: 3 items
+2026-01-03 15:01:29,847 | INFO | 📑 Extraction → Responsable Achat (H/F) | Casablanca (Maroc)
+2026-01-03 15:01:30,251 | INFO | ✅ Offre extraite: Responsable Achat (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:30,251 | INFO |    Missions: 4 items
+2026-01-03 15:01:30,251 | INFO |    Qualifications: 6 items
+2026-01-03 15:01:30,251 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:30,752 | INFO | 📑 Extraction → Chargé d’Infrastructure et sécurité SI | Casablanca (Maroc)
+2026-01-03 15:01:31,159 | INFO | ✅ Offre extraite: Chargé d’Infrastructure et sécurité SI | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:31,159 | INFO |    Missions: 0 items
+2026-01-03 15:01:31,159 | INFO |    Qualifications: 10 items
+2026-01-03 15:01:31,159 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:31,667 | INFO | 📑 Extraction → Analyste de facturation et de relance | Casablanca (Maroc)
+2026-01-03 15:01:32,112 | INFO | ✅ Offre extraite: Analyste de facturation et de relance | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:32,112 | INFO |    Missions: 0 items
+2026-01-03 15:01:32,112 | INFO |    Qualifications: 11 items
+2026-01-03 15:01:32,112 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:32,626 | INFO | 📑 Extraction → Ingénieur Supply Chain – Première Expérience (Fes) | Fès (Maroc)
+2026-01-03 15:01:33,023 | INFO | ✅ Offre extraite: Ingénieur Supply Chain – Première Expérience (Fes) | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:33,023 | INFO |    Missions: 0 items
+2026-01-03 15:01:33,023 | INFO |    Qualifications: 5 items
+2026-01-03 15:01:33,023 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:33,524 | INFO | 📑 Extraction → CONTROLEURS DE GESTION SENIORS (H/F) | Rabat (Maroc)
+2026-01-03 15:01:33,932 | INFO | ✅ Offre extraite: CONTROLEURS DE GESTION SENIORS (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:33,932 | INFO |    Missions: 0 items
+2026-01-03 15:01:33,932 | INFO |    Qualifications: 10 items
+2026-01-03 15:01:33,932 | INFO |    Compétences tech: 3 items
+2026-01-03 15:01:34,434 | INFO | 📑 Extraction → Stagiaire en Développement JAVA (H/F) | Casablanca (Maroc)
+2026-01-03 15:01:34,855 | INFO | ✅ Offre extraite: Stagiaire en Développement JAVA (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:34,855 | INFO |    Missions: 0 items
+2026-01-03 15:01:34,855 | INFO |    Qualifications: 2 items
+2026-01-03 15:01:34,855 | INFO |    Compétences tech: 7 items
+2026-01-03 15:01:35,357 | INFO | 📑 Extraction → Stagiaire Contrôle de Base de Données (H/F) | Casablanca (Maroc)
+2026-01-03 15:01:35,781 | INFO | ✅ Offre extraite: Stagiaire Contrôle de Base de Données (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:35,782 | INFO |    Missions: 2 items
+2026-01-03 15:01:35,782 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:35,782 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:36,284 | INFO | 📑 Extraction → Administrateur IT – Plateforme Esri (ArcGIS) | Casablanca (Maroc)
+2026-01-03 15:01:36,689 | INFO | ✅ Offre extraite: Administrateur IT – Plateforme Esri (ArcGIS) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:36,690 | INFO |    Missions: 0 items
+2026-01-03 15:01:36,690 | INFO |    Qualifications: 5 items
+2026-01-03 15:01:36,690 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:37,191 | INFO | 📑 Extraction → Approvisionneur | Casablanca (Maroc)
+2026-01-03 15:01:37,599 | INFO | ✅ Offre extraite: Approvisionneur | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:37,599 | INFO |    Missions: 0 items
+2026-01-03 15:01:37,599 | INFO |    Qualifications: 8 items
+2026-01-03 15:01:37,599 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:38,101 | INFO | 📑 Extraction → Chef de Cellule Cash Management & Projets divers | Rabat (Maroc)
+2026-01-03 15:01:38,538 | INFO | ✅ Offre extraite: Chef de Cellule Cash Management & Projets divers | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:38,538 | INFO |    Missions: 0 items
+2026-01-03 15:01:38,538 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:38,553 | INFO |    Compétences tech: 7 items
+2026-01-03 15:01:39,053 | INFO | 📑 Extraction → Comptable Fournisseurs | Rabat (Maroc)
+2026-01-03 15:01:39,473 | INFO | ✅ Offre extraite: Comptable Fournisseurs | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:39,474 | INFO |    Missions: 0 items
+2026-01-03 15:01:39,474 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:39,474 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:39,974 | INFO | 📑 Extraction → Auditeur Interne Senior H/F | Agadir (Maroc)
+2026-01-03 15:01:40,344 | INFO | ✅ Offre extraite: Auditeur Interne Senior H/F | Agadir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:40,345 | INFO |    Missions: 0 items
+2026-01-03 15:01:40,345 | INFO |    Qualifications: 9 items
+2026-01-03 15:01:40,345 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:40,847 | INFO | 📑 Extraction → Consultante(e) EPM/Anaplan | Casablanca (Maroc)
+2026-01-03 15:01:41,286 | INFO | ✅ Offre extraite: Consultante(e) EPM/Anaplan | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:41,286 | INFO |    Missions: 0 items
+2026-01-03 15:01:41,287 | INFO |    Qualifications: 3 items
+2026-01-03 15:01:41,287 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:41,788 | INFO | 📑 Extraction → Directeur Commercial Retail | Casablanca (Maroc)
+2026-01-03 15:01:42,168 | INFO | ✅ Offre extraite: Directeur Commercial Retail | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:42,169 | INFO |    Missions: 0 items
+2026-01-03 15:01:42,169 | INFO |    Qualifications: 7 items
+2026-01-03 15:01:42,169 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:42,671 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+analyst&p=1
+2026-01-03 15:01:44,108 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+analyst&p=2
+2026-01-03 15:01:44,505 | INFO | ✅ 6 offres trouvées pour 'data analyst'
+2026-01-03 15:01:44,505 | INFO | 📑 Extraction → Data Analyst | Casablanca (Maroc)
+2026-01-03 15:01:44,900 | INFO | ✅ Offre extraite: Data Analyst | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:44,900 | INFO |    Missions: 0 items
+2026-01-03 15:01:44,901 | INFO |    Qualifications: 8 items
+2026-01-03 15:01:44,901 | INFO |    Compétences tech: 3 items
+2026-01-03 15:01:45,403 | INFO | 📑 Extraction → Analyste Market Intelligence | Casablanca (Maroc)
+2026-01-03 15:01:45,815 | INFO | ✅ Offre extraite: Analyste Market Intelligence | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:45,815 | INFO |    Missions: 0 items
+2026-01-03 15:01:45,816 | INFO |    Qualifications: 4 items
+2026-01-03 15:01:45,816 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:46,317 | INFO | 📑 Extraction → Business Analyst Senior / Télécommunication (H/ F) | Rabat (Maroc)
+2026-01-03 15:01:46,706 | INFO | ✅ Offre extraite: Business Analyst Senior / Télécommunication (H/ F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:46,706 | INFO |    Missions: 0 items
+2026-01-03 15:01:46,706 | INFO |    Qualifications: 4 items
+2026-01-03 15:01:46,706 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:47,207 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyste+data&p=1
+2026-01-03 15:01:48,598 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=analyste+data&p=2
+2026-01-03 15:01:49,001 | INFO | ✅ 2 offres trouvées pour 'analyste data'
+2026-01-03 15:01:49,001 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=business+data+analyst&p=1
+2026-01-03 15:01:50,433 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=business+data+analyst&p=2
+2026-01-03 15:01:50,820 | INFO | ✅ 3 offres trouvées pour 'business data analyst'
+2026-01-03 15:01:50,820 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=bi+analyst&p=1
+2026-01-03 15:01:52,265 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=bi+analyst&p=2
+2026-01-03 15:01:53,730 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=bi+analyst&p=3
+2026-01-03 15:01:55,141 | INFO | 📄 Page 4 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=bi+analyst&p=4
+2026-01-03 15:01:55,576 | INFO | ✅ 22 offres trouvées pour 'bi analyst'
+2026-01-03 15:01:55,576 | INFO | 📑 Extraction → Analyste risque Compliance | Technopolis (Maroc)
+2026-01-03 15:01:56,029 | INFO | ✅ Offre extraite: Analyste risque Compliance | Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:56,029 | INFO |    Missions: 0 items
+2026-01-03 15:01:56,029 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:56,030 | INFO |    Compétences tech: 2 items
+2026-01-03 15:01:56,530 | INFO | 📑 Extraction → Analyste (Mergers & Acquisitions) Sénior | Casablanca (Maroc)
+2026-01-03 15:01:56,916 | INFO | ✅ Offre extraite: Analyste (Mergers & Acquisitions) Sénior | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:56,916 | INFO |    Missions: 3 items
+2026-01-03 15:01:56,916 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:56,917 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:57,425 | INFO | 📑 Extraction → Analyste (Mergers & Acquisitions) Junior | Casablanca (Maroc)
+2026-01-03 15:01:57,974 | INFO | ✅ Offre extraite: Analyste (Mergers & Acquisitions) Junior | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:57,974 | INFO |    Missions: 3 items
+2026-01-03 15:01:57,975 | INFO |    Qualifications: 0 items
+2026-01-03 15:01:57,975 | INFO |    Compétences tech: 1 items
+2026-01-03 15:01:58,476 | INFO | 📑 Extraction → Analyste sécurité des application et projets  (H/F) Salé Technopolis | Rabat (Maroc)
+2026-01-03 15:01:58,913 | INFO | ✅ Offre extraite: Analyste sécurité des application et projets  (H/F) Salé Technopolis | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:58,914 | INFO |    Missions: 0 items
+2026-01-03 15:01:58,914 | INFO |    Qualifications: 1 items
+2026-01-03 15:01:58,914 | INFO |    Compétences tech: 0 items
+2026-01-03 15:01:59,415 | INFO | 📑 Extraction → Quality Assurance Analyst Intermediate | Sala al Jadida (Maroc)
+2026-01-03 15:01:59,819 | INFO | ✅ Offre extraite: Quality Assurance Analyst Intermediate | Sala al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:01:59,819 | INFO |    Missions: 0 items
+2026-01-03 15:01:59,820 | INFO |    Qualifications: 5 items
+2026-01-03 15:01:59,820 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:00,321 | INFO | 📑 Extraction → Nous recrutons un Real Time Analyst (H/F) pour le lancement d’une nouvelle activité sur notre site à CasaCity. | Casablanca (Maroc)
+2026-01-03 15:02:00,777 | INFO | ✅ Offre extraite: Nous recrutons un Real Time Analyst (H/F) pour le lancement d’une nouvelle activité sur notre site à CasaCity. | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:00,777 | INFO |    Missions: 0 items
+2026-01-03 15:02:00,777 | INFO |    Qualifications: 7 items
+2026-01-03 15:02:00,778 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:01,279 | INFO | 📑 Extraction → Lead Business Analyst (H/ F) | Casablanca (Maroc)
+2026-01-03 15:02:01,686 | INFO | ✅ Offre extraite: Lead Business Analyst (H/ F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:01,686 | INFO |    Missions: 0 items
+2026-01-03 15:02:01,687 | INFO |    Qualifications: 11 items
+2026-01-03 15:02:01,687 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:02,188 | INFO | 📑 Extraction → Business Analyst - Asset Management (H/F) | Casablanca (Maroc)
+2026-01-03 15:02:02,576 | INFO | ✅ Offre extraite: Business Analyst - Asset Management (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:02,577 | INFO |    Missions: 0 items
+2026-01-03 15:02:02,577 | INFO |    Qualifications: 9 items
+2026-01-03 15:02:02,577 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:03,078 | INFO | 📑 Extraction → Analyste en Certification (Régime Canadien) | Casablanca (Maroc)
+2026-01-03 15:02:03,489 | INFO | ✅ Offre extraite: Analyste en Certification (Régime Canadien) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:03,490 | INFO |    Missions: 0 items
+2026-01-03 15:02:03,490 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:03,490 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:03,991 | INFO | 📑 Extraction → Systems Analyst | Rabat (Maroc)
+2026-01-03 15:02:04,388 | INFO | ✅ Offre extraite: Systems Analyst | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:04,388 | INFO |    Missions: 0 items
+2026-01-03 15:02:04,388 | INFO |    Qualifications: 7 items
+2026-01-03 15:02:04,388 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:04,892 | INFO | 📑 Extraction → Credit Analyst bilingual (M/F) | Casablanca (Maroc)
+2026-01-03 15:02:05,359 | INFO | ✅ Offre extraite: Credit Analyst bilingual (M/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:05,359 | INFO |    Missions: 0 items
+2026-01-03 15:02:05,360 | INFO |    Qualifications: 7 items
+2026-01-03 15:02:05,360 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:05,861 | INFO | 📑 Extraction → Analyste QA - Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:02:06,243 | INFO | ✅ Offre extraite: Analyste QA - Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:06,243 | INFO |    Missions: 0 items
+2026-01-03 15:02:06,243 | INFO |    Qualifications: 1 items
+2026-01-03 15:02:06,243 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:06,747 | INFO | 📑 Extraction → Analyste Risque H/F | Meknès (Maroc)
+2026-01-03 15:02:07,142 | INFO | ✅ Offre extraite: Analyste Risque H/F | Meknès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:07,142 | INFO |    Missions: 0 items
+2026-01-03 15:02:07,142 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:07,142 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:07,655 | INFO | 📑 Extraction → Ingénieur Analyste  - Décisionnel (H/F) | Casablanca (Maroc)
+2026-01-03 15:02:08,042 | INFO | ✅ Offre extraite: Ingénieur Analyste  - Décisionnel (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:08,042 | INFO |    Missions: 0 items
+2026-01-03 15:02:08,042 | INFO |    Qualifications: 3 items
+2026-01-03 15:02:08,042 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:08,543 | INFO | 📑 Extraction → Product Owner (H/F) | Casablanca (Maroc)
+2026-01-03 15:02:08,986 | INFO | ✅ Offre extraite: Product Owner (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:08,986 | INFO |    Missions: 0 items
+2026-01-03 15:02:08,986 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:08,986 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:09,488 | INFO | 📑 Extraction → Financial Analyst (M/F) | Casablanca (Maroc)
+2026-01-03 15:02:09,899 | INFO | ✅ Offre extraite: Financial Analyst (M/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:09,899 | INFO |    Missions: 0 items
+2026-01-03 15:02:09,899 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:09,900 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:10,401 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=machine+learning&p=1
+2026-01-03 15:02:11,835 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=machine+learning&p=2
+2026-01-03 15:02:12,228 | INFO | ✅ 6 offres trouvées pour 'machine learning'
+2026-01-03 15:02:12,229 | INFO | 📑 Extraction → Ingénieur IA H/F | Meknès (Maroc)
+2026-01-03 15:02:12,660 | INFO | ✅ Offre extraite: Ingénieur IA H/F | Meknès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:12,660 | INFO |    Missions: 0 items
+2026-01-03 15:02:12,660 | INFO |    Qualifications: 4 items
+2026-01-03 15:02:12,661 | INFO |    Compétences tech: 5 items
+2026-01-03 15:02:13,161 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=apprentissage+automatique&p=1
+2026-01-03 15:02:13,562 | INFO | ✅ 0 offres trouvées pour 'apprentissage automatique'
+2026-01-03 15:02:13,563 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ml+engineer&p=1
+2026-01-03 15:02:14,984 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ml+engineer&p=2
+2026-01-03 15:02:15,385 | INFO | ✅ 4 offres trouvées pour 'ml engineer'
+2026-01-03 15:02:15,385 | INFO | 📑 Extraction → Senior AI Engineer | Rabat (Maroc)
+2026-01-03 15:02:15,822 | INFO | ✅ Offre extraite: Senior AI Engineer | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:15,822 | INFO |    Missions: 0 items
+2026-01-03 15:02:15,822 | INFO |    Qualifications: 12 items
+2026-01-03 15:02:15,822 | INFO |    Compétences tech: 4 items
+2026-01-03 15:02:16,330 | INFO | 📑 Extraction → Research Assistant in AI, Autonomy & Digital Platforms for Drones | Benguerir (Maroc)
+2026-01-03 15:02:16,816 | INFO | ✅ Offre extraite: Research Assistant in AI, Autonomy & Digital Platforms for Drones | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:16,817 | INFO |    Missions: 0 items
+2026-01-03 15:02:16,817 | INFO |    Qualifications: 4 items
+2026-01-03 15:02:16,817 | INFO |    Compétences tech: 4 items
+2026-01-03 15:02:17,318 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=intelligence+artificielle&p=1
+2026-01-03 15:02:18,743 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=intelligence+artificielle&p=2
+2026-01-03 15:02:19,154 | INFO | ✅ 4 offres trouvées pour 'intelligence artificielle'
+2026-01-03 15:02:19,156 | INFO | 📑 Extraction → Directeur des Systèmes d’Information H/F Ref. 006406 | Casablanca (Maroc)
+2026-01-03 15:02:19,545 | INFO | ✅ Offre extraite: Directeur des Systèmes d’Information H/F Ref. 006406 | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:19,546 | INFO |    Missions: 0 items
+2026-01-03 15:02:19,546 | INFO |    Qualifications: 2 items
+2026-01-03 15:02:19,547 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:20,055 | INFO | 📑 Extraction → Cadre Communication | Rabat (Maroc)
+2026-01-03 15:02:20,451 | INFO | ✅ Offre extraite: Cadre Communication | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:20,452 | INFO |    Missions: 0 items
+2026-01-03 15:02:20,452 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:20,452 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:20,953 | INFO | 📑 Extraction → Coordinateur Audit & Conformité | Technopolis (Maroc)
+2026-01-03 15:02:21,385 | INFO | ✅ Offre extraite: Coordinateur Audit & Conformité | Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:21,385 | INFO |    Missions: 3 items
+2026-01-03 15:02:21,385 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:21,385 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:21,887 | INFO | 📑 Extraction → Coordinateur Qualité et Amélioration Continue | Technopolis (Maroc)
+2026-01-03 15:02:22,328 | INFO | ✅ Offre extraite: Coordinateur Qualité et Amélioration Continue | Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:22,328 | INFO |    Missions: 3 items
+2026-01-03 15:02:22,329 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:22,329 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:22,829 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=1
+2026-01-03 15:02:24,282 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=2
+2026-01-03 15:02:25,725 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=3
+2026-01-03 15:02:27,165 | INFO | 📄 Page 4 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=4
+2026-01-03 15:02:28,602 | INFO | 📄 Page 5 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=5
+2026-01-03 15:02:30,024 | INFO | 📄 Page 6 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=6
+2026-01-03 15:02:31,470 | INFO | 📄 Page 7 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=ai+engineer&p=7
+2026-01-03 15:02:31,884 | INFO | ✅ 60 offres trouvées pour 'ai engineer'
+2026-01-03 15:02:31,886 | INFO | 📑 Extraction → Aftermarket buyer | Casablanca (Maroc)
+2026-01-03 15:02:32,273 | INFO | ✅ Offre extraite: Aftermarket buyer | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:32,273 | INFO |    Missions: 0 items
+2026-01-03 15:02:32,274 | INFO |    Qualifications: 8 items
+2026-01-03 15:02:32,274 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:32,775 | INFO | 📑 Extraction → Développeur Dynatrace Engineer | Rabat (Maroc)
+2026-01-03 15:02:33,217 | INFO | ✅ Offre extraite: Développeur Dynatrace Engineer | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:33,218 | INFO |    Missions: 0 items
+2026-01-03 15:02:33,218 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:33,218 | INFO |    Compétences tech: 4 items
+2026-01-03 15:02:33,724 | INFO | 📑 Extraction → Supply  Chain Crisis Management | Casablanca (Maroc)
+2026-01-03 15:02:34,173 | INFO | ✅ Offre extraite: Supply  Chain Crisis Management | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:34,173 | INFO |    Missions: 0 items
+2026-01-03 15:02:34,174 | INFO |    Qualifications: 6 items
+2026-01-03 15:02:34,174 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:34,675 | INFO | 📑 Extraction → Security Engineer | Benguerir (Maroc)
+2026-01-03 15:02:35,105 | INFO | ✅ Offre extraite: Security Engineer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:35,105 | INFO |    Missions: 0 items
+2026-01-03 15:02:35,105 | INFO |    Qualifications: 3 items
+2026-01-03 15:02:35,105 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:35,606 | INFO | 📑 Extraction → Ingénieur Conception Mécanique | Casablanca (Maroc)
+2026-01-03 15:02:36,008 | INFO | ✅ Offre extraite: Ingénieur Conception Mécanique | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:36,009 | INFO |    Missions: 0 items
+2026-01-03 15:02:36,009 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:36,009 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:36,511 | INFO | 📑 Extraction → Ingénieur Qualité Assurance | Casablanca (Maroc)
+2026-01-03 15:02:36,899 | INFO | ✅ Offre extraite: Ingénieur Qualité Assurance | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:36,899 | INFO |    Missions: 0 items
+2026-01-03 15:02:36,899 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:36,899 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:37,409 | INFO | 📑 Extraction → IT Sales Engineer Offshore (H/F) | Technopolis, Sala Al Jadida (Maroc)
+2026-01-03 15:02:37,831 | INFO | ✅ Offre extraite: IT Sales Engineer Offshore (H/F) | Technopolis, Sala Al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:37,831 | INFO |    Missions: 0 items
+2026-01-03 15:02:37,831 | INFO |    Qualifications: 2 items
+2026-01-03 15:02:37,831 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:38,341 | INFO | 📑 Extraction → Ingénieur R&D en Engrenages | Casablanca (Maroc)
+2026-01-03 15:02:38,747 | INFO | ✅ Offre extraite: Ingénieur R&D en Engrenages | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:38,747 | INFO |    Missions: 0 items
+2026-01-03 15:02:38,747 | INFO |    Qualifications: 6 items
+2026-01-03 15:02:38,747 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:39,256 | INFO | 📑 Extraction → Ingénieur En Conception De Roulements | Casablanca (Maroc)
+2026-01-03 15:02:39,658 | INFO | ✅ Offre extraite: Ingénieur En Conception De Roulements | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:39,658 | INFO |    Missions: 0 items
+2026-01-03 15:02:39,659 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:39,659 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:40,160 | INFO | 📑 Extraction → Sub System Technical Leader | Kénitra (Maroc)
+2026-01-03 15:02:40,572 | INFO | ✅ Offre extraite: Sub System Technical Leader | Kénitra (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:40,573 | INFO |    Missions: 0 items
+2026-01-03 15:02:40,573 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:40,573 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:41,074 | INFO | 📑 Extraction → Catalog Data Assistant | Casablanca (Maroc)
+2026-01-03 15:02:41,512 | INFO | ✅ Offre extraite: Catalog Data Assistant | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:41,513 | INFO |    Missions: 0 items
+2026-01-03 15:02:41,513 | INFO |    Qualifications: 7 items
+2026-01-03 15:02:41,513 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:42,014 | INFO | 📑 Extraction → Product Owner (H/ F) | Casablanca (Maroc)
+2026-01-03 15:02:42,411 | INFO | ✅ Offre extraite: Product Owner (H/ F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:42,411 | INFO |    Missions: 0 items
+2026-01-03 15:02:42,411 | INFO |    Qualifications: 11 items
+2026-01-03 15:02:42,411 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:42,918 | INFO | 📑 Extraction → B2 - Certifying Engineer | Casablanca (Maroc)
+2026-01-03 15:02:43,313 | INFO | ✅ Offre extraite: B2 - Certifying Engineer | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:43,313 | INFO |    Missions: 0 items
+2026-01-03 15:02:43,313 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:43,313 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:43,815 | INFO | 📑 Extraction → Aircraft Technician – Base Maintenance | Dubai (Maroc)
+2026-01-03 15:02:44,211 | INFO | ✅ Offre extraite: Aircraft Technician – Base Maintenance | Dubai (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:44,212 | INFO |    Missions: 0 items
+2026-01-03 15:02:44,212 | INFO |    Qualifications: 9 items
+2026-01-03 15:02:44,213 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:44,714 | INFO | 📑 Extraction → Data Engineer Confirmée - Microsoft Fabric | Casablanca (Maroc)
+2026-01-03 15:02:45,109 | INFO | ✅ Offre extraite: Data Engineer Confirmée - Microsoft Fabric | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:45,109 | INFO |    Missions: 0 items
+2026-01-03 15:02:45,110 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:45,110 | INFO |    Compétences tech: 4 items
+2026-01-03 15:02:45,611 | INFO | 📑 Extraction → Data Engineer Sénior - Microsoft Fabric | Casablanca (Maroc)
+2026-01-03 15:02:45,996 | INFO | ✅ Offre extraite: Data Engineer Sénior - Microsoft Fabric | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:45,996 | INFO |    Missions: 0 items
+2026-01-03 15:02:45,996 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:45,996 | INFO |    Compétences tech: 5 items
+2026-01-03 15:02:46,498 | INFO | 📑 Extraction → Technicien(ne) Mécanique Junior | Fès (Maroc)
+2026-01-03 15:02:46,894 | INFO | ✅ Offre extraite: Technicien(ne) Mécanique Junior | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:46,894 | INFO |    Missions: 0 items
+2026-01-03 15:02:46,894 | INFO |    Qualifications: 8 items
+2026-01-03 15:02:46,894 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:47,402 | INFO | 📑 Extraction → Technicien(ne) Industriel Débutant | Fès (Maroc)
+2026-01-03 15:02:47,806 | INFO | ✅ Offre extraite: Technicien(ne) Industriel Débutant | Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:47,806 | INFO |    Missions: 0 items
+2026-01-03 15:02:47,806 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:47,806 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:48,312 | INFO | 📑 Extraction → QA specialist / Engineer | Jorf Lasfar / region of ELJADIDA (Maroc)
+2026-01-03 15:02:48,688 | INFO | ✅ Offre extraite: QA specialist / Engineer | Jorf Lasfar / region of ELJADIDA (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:48,689 | INFO |    Missions: 0 items
+2026-01-03 15:02:48,689 | INFO |    Qualifications: 11 items
+2026-01-03 15:02:48,689 | INFO |    Compétences tech: 0 items
+2026-01-03 15:02:49,189 | INFO | 📑 Extraction → Customs Senior Specialist | Tanger (Maroc)
+2026-01-03 15:02:49,644 | INFO | ✅ Offre extraite: Customs Senior Specialist | Tanger (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:49,644 | INFO |    Missions: 0 items
+2026-01-03 15:02:49,644 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:49,644 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:50,146 | INFO | 📑 Extraction → Assistant de recherche en liaison scientifique | Benguerir (Maroc)
+2026-01-03 15:02:50,584 | INFO | ✅ Offre extraite: Assistant de recherche en liaison scientifique | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:50,584 | INFO |    Missions: 4 items
+2026-01-03 15:02:50,584 | INFO |    Qualifications: 5 items
+2026-01-03 15:02:50,584 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:51,094 | INFO | 📑 Extraction → Data Engineer JAVA / SPARK - Confirmé / Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:02:51,504 | INFO | ✅ Offre extraite: Data Engineer JAVA / SPARK - Confirmé / Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:51,504 | INFO |    Missions: 5 items
+2026-01-03 15:02:51,504 | INFO |    Qualifications: 6 items
+2026-01-03 15:02:51,504 | INFO |    Compétences tech: 4 items
+2026-01-03 15:02:52,006 | INFO | 📑 Extraction → Data Engineer PYTHON / SPARK - Confirmé /Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:02:52,416 | INFO | ✅ Offre extraite: Data Engineer PYTHON / SPARK - Confirmé /Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:52,416 | INFO |    Missions: 3 items
+2026-01-03 15:02:52,416 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:52,416 | INFO |    Compétences tech: 3 items
+2026-01-03 15:02:52,920 | INFO | 📑 Extraction → Data Engineer - BIG Data / ETL / TERADATA - Confirmé /Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:02:53,316 | INFO | ✅ Offre extraite: Data Engineer - BIG Data / ETL / TERADATA - Confirmé /Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:53,317 | INFO |    Missions: 4 items
+2026-01-03 15:02:53,317 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:53,317 | INFO |    Compétences tech: 3 items
+2026-01-03 15:02:53,820 | INFO | 📑 Extraction → Senior Instrumentation Engineer | Benguerir (Maroc)
+2026-01-03 15:02:54,266 | INFO | ✅ Offre extraite: Senior Instrumentation Engineer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:54,267 | INFO |    Missions: 0 items
+2026-01-03 15:02:54,267 | INFO |    Qualifications: 2 items
+2026-01-03 15:02:54,267 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:54,788 | INFO | 📑 Extraction → Engineer AIoT Robotic Lab | Benguerir (Maroc)
+2026-01-03 15:02:55,239 | INFO | ✅ Offre extraite: Engineer AIoT Robotic Lab | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:55,239 | INFO |    Missions: 0 items
+2026-01-03 15:02:55,239 | INFO |    Qualifications: 1 items
+2026-01-03 15:02:55,239 | INFO |    Compétences tech: 3 items
+2026-01-03 15:02:55,740 | INFO | 📑 Extraction → Technicien(ne) en industrie pharmaceutique | Casablanca (Maroc)
+2026-01-03 15:02:56,129 | INFO | ✅ Offre extraite: Technicien(ne) en industrie pharmaceutique | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:56,129 | INFO |    Missions: 0 items
+2026-01-03 15:02:56,129 | INFO |    Qualifications: 4 items
+2026-01-03 15:02:56,129 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:56,634 | INFO | 📑 Extraction → Site Reliability Engineer | Rabat (Maroc)
+2026-01-03 15:02:57,041 | INFO | ✅ Offre extraite: Site Reliability Engineer | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:57,042 | INFO |    Missions: 0 items
+2026-01-03 15:02:57,042 | INFO |    Qualifications: 8 items
+2026-01-03 15:02:57,042 | INFO |    Compétences tech: 3 items
+2026-01-03 15:02:57,543 | INFO | 📑 Extraction → Ingénieure/Ingénieur Google Cloud Platform (H/F) | Casablanca / Rabat (Maroc)
+2026-01-03 15:02:57,967 | INFO | ✅ Offre extraite: Ingénieure/Ingénieur Google Cloud Platform (H/F) | Casablanca / Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:57,967 | INFO |    Missions: 0 items
+2026-01-03 15:02:57,967 | INFO |    Qualifications: 8 items
+2026-01-03 15:02:57,967 | INFO |    Compétences tech: 2 items
+2026-01-03 15:02:58,469 | INFO | 📑 Extraction → XPS Engineer | Benguerir (Maroc)
+2026-01-03 15:02:58,894 | INFO | ✅ Offre extraite: XPS Engineer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:58,894 | INFO |    Missions: 0 items
+2026-01-03 15:02:58,894 | INFO |    Qualifications: 10 items
+2026-01-03 15:02:58,894 | INFO |    Compétences tech: 1 items
+2026-01-03 15:02:59,405 | INFO | 📑 Extraction → Chargé de développement mécatronique | Casablanca (Maroc)
+2026-01-03 15:02:59,834 | INFO | ✅ Offre extraite: Chargé de développement mécatronique | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:02:59,834 | INFO |    Missions: 0 items
+2026-01-03 15:02:59,834 | INFO |    Qualifications: 0 items
+2026-01-03 15:02:59,841 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:00,343 | INFO | 📑 Extraction → Chargé de Développement Hardware | Casablanca (Maroc)
+2026-01-03 15:03:00,734 | INFO | ✅ Offre extraite: Chargé de Développement Hardware | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:00,734 | INFO |    Missions: 0 items
+2026-01-03 15:03:00,735 | INFO |    Qualifications: 5 items
+2026-01-03 15:03:00,735 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:01,236 | INFO | 📑 Extraction → GenAI / Agentic AI Specialist (H/F) | Rabat (Maroc)
+2026-01-03 15:03:01,703 | INFO | ✅ Offre extraite: GenAI / Agentic AI Specialist (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:01,703 | INFO |    Missions: 0 items
+2026-01-03 15:03:01,703 | INFO |    Qualifications: 8 items
+2026-01-03 15:03:01,704 | INFO |    Compétences tech: 6 items
+2026-01-03 15:03:02,206 | INFO | 📑 Extraction → Research Engineer / Research Assistant Position in Silicon Resources Valorization | Benguerir (Maroc)
+2026-01-03 15:03:02,688 | INFO | ✅ Offre extraite: Research Engineer / Research Assistant Position in Silicon Resources Valorization | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:02,688 | INFO |    Missions: 0 items
+2026-01-03 15:03:02,689 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:02,689 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:03,190 | INFO | 📑 Extraction → Research Engineer / Research Assistant Position in Mineral Processing | Benguerir (Maroc)
+2026-01-03 15:03:03,631 | INFO | ✅ Offre extraite: Research Engineer / Research Assistant Position in Mineral Processing | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:03,632 | INFO |    Missions: 0 items
+2026-01-03 15:03:03,632 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:03,633 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:04,133 | INFO | 📑 Extraction → Research Assistant Position in non-conventional phosphates beneficiation | Benguerir (Maroc)
+2026-01-03 15:03:04,580 | INFO | ✅ Offre extraite: Research Assistant Position in non-conventional phosphates beneficiation | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:04,581 | INFO |    Missions: 0 items
+2026-01-03 15:03:04,581 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:04,581 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:05,083 | INFO | 📑 Extraction → CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc)
+2026-01-03 15:03:05,515 | INFO | ✅ Offre extraite: CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:05,516 | INFO |    Missions: 13 items
+2026-01-03 15:03:05,516 | INFO |    Qualifications: 10 items
+2026-01-03 15:03:05,516 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:06,026 | INFO | 📑 Extraction → CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc)
+2026-01-03 15:03:06,491 | INFO | ✅ Offre extraite: CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:06,493 | INFO |    Missions: 5 items
+2026-01-03 15:03:06,493 | INFO |    Qualifications: 10 items
+2026-01-03 15:03:06,493 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:06,995 | INFO | 📑 Extraction → CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc)
+2026-01-03 15:03:07,418 | INFO | ✅ Offre extraite: CORELAB Engineer | Ben Guerir, Marrakech-Safi, Maroc (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:07,418 | INFO |    Missions: 13 items
+2026-01-03 15:03:07,418 | INFO |    Qualifications: 10 items
+2026-01-03 15:03:07,418 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:07,929 | INFO | 📑 Extraction → Quality Manager (M/F) | Meknès (Maroc)
+2026-01-03 15:03:08,363 | INFO | ✅ Offre extraite: Quality Manager (M/F) | Meknès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:08,364 | INFO |    Missions: 0 items
+2026-01-03 15:03:08,364 | INFO |    Qualifications: 6 items
+2026-01-03 15:03:08,365 | INFO |    Compétences tech: 0 items
+2026-01-03 15:03:08,866 | INFO | 📑 Extraction → Design Engineer Components FAS (m/f/d) | Rabat (Maroc)
+2026-01-03 15:03:09,333 | INFO | ✅ Offre extraite: Design Engineer Components FAS (m/f/d) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:09,333 | INFO |    Missions: 0 items
+2026-01-03 15:03:09,333 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:09,333 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:09,844 | INFO | 📑 Extraction → Mechanical lead | Kénitra (Maroc)
+2026-01-03 15:03:10,236 | INFO | ✅ Offre extraite: Mechanical lead | Kénitra (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:10,236 | INFO |    Missions: 0 items
+2026-01-03 15:03:10,236 | INFO |    Qualifications: 8 items
+2026-01-03 15:03:10,236 | INFO |    Compétences tech: 0 items
+2026-01-03 15:03:10,742 | INFO | 📑 Extraction → Ingénieur Système | Casablanca/Fès (Maroc)
+2026-01-03 15:03:11,148 | INFO | ✅ Offre extraite: Ingénieur Système | Casablanca/Fès (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:11,148 | INFO |    Missions: 0 items
+2026-01-03 15:03:11,148 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:11,148 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:11,655 | INFO | 📑 Extraction → Transformation & Change consultant (H/F) | Casablanca (Maroc)
+2026-01-03 15:03:12,104 | INFO | ✅ Offre extraite: Transformation & Change consultant (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:12,105 | INFO |    Missions: 0 items
+2026-01-03 15:03:12,105 | INFO |    Qualifications: 14 items
+2026-01-03 15:03:12,105 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:12,606 | INFO | 📑 Extraction → Director – Grounds & Maintenance | Ifrane (Maroc)
+2026-01-03 15:03:13,006 | INFO | ✅ Offre extraite: Director – Grounds & Maintenance | Ifrane (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:13,006 | INFO |    Missions: 0 items
+2026-01-03 15:03:13,006 | INFO |    Qualifications: 3 items
+2026-01-03 15:03:13,006 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:13,511 | INFO | 📑 Extraction → Submit Your Spontaneous Application and Join Stellantis ! | Casablanca (Maroc)
+2026-01-03 15:03:13,936 | INFO | ✅ Offre extraite: Submit Your Spontaneous Application and Join Stellantis ! | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:13,937 | INFO |    Missions: 0 items
+2026-01-03 15:03:13,937 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:13,937 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:14,438 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+mining&p=1
+2026-01-03 15:03:15,852 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+mining&p=2
+2026-01-03 15:03:16,237 | INFO | ✅ 1 offres trouvées pour 'data mining'
+2026-01-03 15:03:16,238 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=exploration+de+données&p=1
+2026-01-03 15:03:16,635 | INFO | ✅ 0 offres trouvées pour 'exploration de données'
+2026-01-03 15:03:16,635 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=scientifique+des+données&p=1
+2026-01-03 15:03:18,062 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=scientifique+des+données&p=2
+2026-01-03 15:03:18,469 | INFO | ✅ 2 offres trouvées pour 'scientifique des données'
+2026-01-03 15:03:18,469 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=intern+data+science&p=1
+2026-01-03 15:03:19,869 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=intern+data+science&p=2
+2026-01-03 15:03:20,277 | INFO | ✅ 2 offres trouvées pour 'intern data science'
+2026-01-03 15:03:20,278 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=stagiaire+data+science&p=1
+2026-01-03 15:03:21,731 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=stagiaire+data+science&p=2
+2026-01-03 15:03:22,136 | INFO | ✅ 1 offres trouvées pour 'stagiaire data science'
+2026-01-03 15:03:22,136 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=junior+data+analyst&p=1
+2026-01-03 15:03:22,501 | INFO | ✅ 0 offres trouvées pour 'junior data analyst'
+2026-01-03 15:03:22,501 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=software+developer&p=1
+2026-01-03 15:03:23,934 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=software+developer&p=2
+2026-01-03 15:03:24,318 | INFO | ✅ 6 offres trouvées pour 'software developer'
+2026-01-03 15:03:24,318 | INFO | 📑 Extraction → Senior Software Developer | Sala al Jadida (Maroc)
+2026-01-03 15:03:24,697 | INFO | ✅ Offre extraite: Senior Software Developer | Sala al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:24,697 | INFO |    Missions: 0 items
+2026-01-03 15:03:24,697 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:24,697 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:25,210 | INFO | 📑 Extraction → Internship Offer - RFID Firmware & Mobile Application Developer | Benguerir (Maroc)
+2026-01-03 15:03:25,660 | INFO | ✅ Offre extraite: Internship Offer - RFID Firmware & Mobile Application Developer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:25,660 | INFO |    Missions: 0 items
+2026-01-03 15:03:25,660 | INFO |    Qualifications: 12 items
+2026-01-03 15:03:25,660 | INFO |    Compétences tech: 5 items
+2026-01-03 15:03:26,161 | INFO | 📑 Extraction → Internship Offer - RFID Firmware & Mobile Application Developer | Benguerir (Maroc)
+2026-01-03 15:03:26,627 | INFO | ✅ Offre extraite: Internship Offer - RFID Firmware & Mobile Application Developer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:26,627 | INFO |    Missions: 0 items
+2026-01-03 15:03:26,628 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:26,628 | INFO |    Compétences tech: 5 items
+2026-01-03 15:03:27,128 | INFO | 📑 Extraction → Software Tester (UDS) | Rabat (Maroc)
+2026-01-03 15:03:27,628 | INFO | ✅ Offre extraite: Software Tester (UDS) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:27,628 | INFO |    Missions: 0 items
+2026-01-03 15:03:27,628 | INFO |    Qualifications: 5 items
+2026-01-03 15:03:27,629 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:28,129 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=développeur+logiciel&p=1
+2026-01-03 15:03:29,532 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=développeur+logiciel&p=2
+2026-01-03 15:03:29,930 | INFO | ✅ 2 offres trouvées pour 'développeur logiciel'
+2026-01-03 15:03:29,931 | INFO | 📑 Extraction → Développeur Fullstack PHP Symfony - Expert | Rabat (Maroc)
+2026-01-03 15:03:30,318 | INFO | ✅ Offre extraite: Développeur Fullstack PHP Symfony - Expert | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:30,319 | INFO |    Missions: 0 items
+2026-01-03 15:03:30,319 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:30,319 | INFO |    Compétences tech: 6 items
+2026-01-03 15:03:30,821 | INFO | 📑 Extraction → Concepteur Développeur PHP (H/F) | Casablanca (Maroc)
+2026-01-03 15:03:31,272 | INFO | ✅ Offre extraite: Concepteur Développeur PHP (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:31,272 | INFO |    Missions: 0 items
+2026-01-03 15:03:31,273 | INFO |    Qualifications: 11 items
+2026-01-03 15:03:31,273 | INFO |    Compétences tech: 6 items
+2026-01-03 15:03:31,774 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=web+development&p=1
+2026-01-03 15:03:33,182 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=web+development&p=2
+2026-01-03 15:03:33,561 | INFO | ✅ 4 offres trouvées pour 'web development'
+2026-01-03 15:03:33,561 | INFO | 📑 Extraction → Senior Web Developer | Sala al Jadida (Maroc)
+2026-01-03 15:03:33,974 | INFO | ✅ Offre extraite: Senior Web Developer | Sala al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:33,974 | INFO |    Missions: 0 items
+2026-01-03 15:03:33,974 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:33,974 | INFO |    Compétences tech: 4 items
+2026-01-03 15:03:34,478 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=développement+web&p=1
+2026-01-03 15:03:35,921 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=développement+web&p=2
+2026-01-03 15:03:37,345 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=développement+web&p=3
+2026-01-03 15:03:37,741 | INFO | ✅ 12 offres trouvées pour 'développement web'
+2026-01-03 15:03:37,741 | INFO | 📑 Extraction → Ingénieur Développement en .NET expérimenté (e) parfaitement francophone | Casablanca (Maroc)
+2026-01-03 15:03:38,238 | INFO | ✅ Offre extraite: Ingénieur Développement en .NET expérimenté (e) parfaitement francophone | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:38,238 | INFO |    Missions: 0 items
+2026-01-03 15:03:38,238 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:38,238 | INFO |    Compétences tech: 2 items
+2026-01-03 15:03:38,740 | INFO | 📑 Extraction → Consultant Technique Senior ServiceNow | Casablanca (Maroc)
+2026-01-03 15:03:39,188 | INFO | ✅ Offre extraite: Consultant Technique Senior ServiceNow | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:39,188 | INFO |    Missions: 0 items
+2026-01-03 15:03:39,188 | INFO |    Qualifications: 8 items
+2026-01-03 15:03:39,188 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:39,698 | INFO | 📑 Extraction → Consultant Technique Senior ServiceNow (H/F) | Rabat, Rabat-Salé-Kénitra, Maroc (Maroc)
+2026-01-03 15:03:40,143 | INFO | ✅ Offre extraite: Consultant Technique Senior ServiceNow (H/F) | Rabat, Rabat-Salé-Kénitra, Maroc (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:40,143 | INFO |    Missions: 0 items
+2026-01-03 15:03:40,143 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:40,143 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:40,645 | INFO | 📑 Extraction → Ingénieur Back-End | Rabat (Maroc)
+2026-01-03 15:03:41,028 | INFO | ✅ Offre extraite: Ingénieur Back-End | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:41,028 | INFO |    Missions: 0 items
+2026-01-03 15:03:41,028 | INFO |    Qualifications: 6 items
+2026-01-03 15:03:41,028 | INFO |    Compétences tech: 0 items
+2026-01-03 15:03:41,530 | INFO | 📑 Extraction → Professeur Assistant H/F | Rabat (Maroc)
+2026-01-03 15:03:41,968 | INFO | ✅ Offre extraite: Professeur Assistant H/F | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:41,969 | INFO |    Missions: 0 items
+2026-01-03 15:03:41,969 | INFO |    Qualifications: 10 items
+2026-01-03 15:03:41,969 | INFO |    Compétences tech: 0 items
+2026-01-03 15:03:42,470 | INFO | 📑 Extraction → Chargé (e) d’insertion | Safi (Maroc)
+2026-01-03 15:03:42,902 | INFO | ✅ Offre extraite: Chargé (e) d’insertion | Safi (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:42,902 | INFO |    Missions: 0 items
+2026-01-03 15:03:42,902 | INFO |    Qualifications: 2 items
+2026-01-03 15:03:42,902 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:43,406 | INFO | 📑 Extraction → Chargé de Développement Communication-freelance | Tanger (Maroc)
+2026-01-03 15:03:43,800 | INFO | ✅ Offre extraite: Chargé de Développement Communication-freelance | Tanger (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:43,800 | INFO |    Missions: 0 items
+2026-01-03 15:03:43,800 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:43,800 | INFO |    Compétences tech: 2 items
+2026-01-03 15:03:44,312 | INFO | 📑 Extraction → Node.JS Developer | Casablanca (Maroc)
+2026-01-03 15:03:44,708 | INFO | ✅ Offre extraite: Node.JS Developer | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:44,709 | INFO |    Missions: 0 items
+2026-01-03 15:03:44,709 | INFO |    Qualifications: 7 items
+2026-01-03 15:03:44,709 | INFO |    Compétences tech: 10 items
+2026-01-03 15:03:45,210 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=frontend&p=1
+2026-01-03 15:03:46,603 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=frontend&p=2
+2026-01-03 15:03:46,994 | INFO | ✅ 2 offres trouvées pour 'frontend'
+2026-01-03 15:03:46,996 | INFO | 📑 Extraction → Développeur C#/.NET Core | Casablanca (Maroc)
+2026-01-03 15:03:47,406 | INFO | ✅ Offre extraite: Développeur C#/.NET Core | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:47,406 | INFO |    Missions: 2 items
+2026-01-03 15:03:47,406 | INFO |    Qualifications: 1 items
+2026-01-03 15:03:47,407 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:47,908 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=backend&p=1
+2026-01-03 15:03:49,344 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=backend&p=2
+2026-01-03 15:03:49,745 | INFO | ✅ 10 offres trouvées pour 'backend'
+2026-01-03 15:03:49,746 | INFO | 📑 Extraction → Concepteur Développeur Fullstack  (H/F) | Casablanca (Maroc)
+2026-01-03 15:03:50,151 | INFO | ✅ Offre extraite: Concepteur Développeur Fullstack  (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:50,151 | INFO |    Missions: 0 items
+2026-01-03 15:03:50,151 | INFO |    Qualifications: 5 items
+2026-01-03 15:03:50,152 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:50,652 | INFO | 📑 Extraction → Ingénieur Backend Java/Swift  – Secteur Bancaire H/F | Rabat (Maroc)
+2026-01-03 15:03:51,116 | INFO | ✅ Offre extraite: Ingénieur Backend Java/Swift  – Secteur Bancaire H/F | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:51,117 | INFO |    Missions: 0 items
+2026-01-03 15:03:51,117 | INFO |    Qualifications: 6 items
+2026-01-03 15:03:51,118 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:51,619 | INFO | 📑 Extraction → Testeur Automatisation - Confirmé (H/F) | Rabat (Maroc)
+2026-01-03 15:03:52,031 | INFO | ✅ Offre extraite: Testeur Automatisation - Confirmé (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:52,031 | INFO |    Missions: 0 items
+2026-01-03 15:03:52,032 | INFO |    Qualifications: 4 items
+2026-01-03 15:03:52,032 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:52,534 | INFO | 📑 Extraction → Référent Validation - Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:03:52,951 | INFO | ✅ Offre extraite: Référent Validation - Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:52,952 | INFO |    Missions: 0 items
+2026-01-03 15:03:52,952 | INFO |    Qualifications: 3 items
+2026-01-03 15:03:52,952 | INFO |    Compétences tech: 0 items
+2026-01-03 15:03:53,454 | INFO | 📑 Extraction → Chef de Projet -TEST QA - Expert /Senior (H/F) | Rabat (Maroc)
+2026-01-03 15:03:53,852 | INFO | ✅ Offre extraite: Chef de Projet -TEST QA - Expert /Senior (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:53,853 | INFO |    Missions: 0 items
+2026-01-03 15:03:53,853 | INFO |    Qualifications: 4 items
+2026-01-03 15:03:53,854 | INFO |    Compétences tech: 2 items
+2026-01-03 15:03:54,355 | INFO | 📑 Extraction → Référent Validation - Junior /Confirmé (H/F) | Rabat (Maroc)
+2026-01-03 15:03:54,761 | INFO | ✅ Offre extraite: Référent Validation - Junior /Confirmé (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:54,761 | INFO |    Missions: 6 items
+2026-01-03 15:03:54,762 | INFO |    Qualifications: 3 items
+2026-01-03 15:03:54,762 | INFO |    Compétences tech: 1 items
+2026-01-03 15:03:55,263 | INFO | 📑 Extraction → Ingénieur DevOps (f/h) | Casablanca (Maroc)
+2026-01-03 15:03:55,730 | INFO | ✅ Offre extraite: Ingénieur DevOps (f/h) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:55,731 | INFO |    Missions: 0 items
+2026-01-03 15:03:55,731 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:55,732 | INFO |    Compétences tech: 9 items
+2026-01-03 15:03:56,233 | INFO | 📑 Extraction → Concepteur Développeur Fullstack (f/h) | Casablanca (Maroc)
+2026-01-03 15:03:56,675 | INFO | ✅ Offre extraite: Concepteur Développeur Fullstack (f/h) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:03:56,676 | INFO |    Missions: 3 items
+2026-01-03 15:03:56,676 | INFO |    Qualifications: 0 items
+2026-01-03 15:03:56,676 | INFO |    Compétences tech: 3 items
+2026-01-03 15:03:57,177 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=full+stack&p=1
+2026-01-03 15:03:58,647 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=full+stack&p=2
+2026-01-03 15:04:00,071 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=full+stack&p=3
+2026-01-03 15:04:00,513 | INFO | ✅ 11 offres trouvées pour 'full stack'
+2026-01-03 15:04:00,514 | INFO | 📑 Extraction → JAVA SOFTWARE FULL STACK SENIOR | Casablanca (Maroc)
+2026-01-03 15:04:00,886 | INFO | ✅ Offre extraite: JAVA SOFTWARE FULL STACK SENIOR | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:00,886 | INFO |    Missions: 0 items
+2026-01-03 15:04:00,886 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:00,887 | INFO |    Compétences tech: 4 items
+2026-01-03 15:04:01,388 | INFO | 📑 Extraction → Développeur Full Stack ( H/F ) | Casablanca (Maroc)
+2026-01-03 15:04:01,794 | INFO | ✅ Offre extraite: Développeur Full Stack ( H/F ) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:01,795 | INFO |    Missions: 0 items
+2026-01-03 15:04:01,795 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:01,795 | INFO |    Compétences tech: 6 items
+2026-01-03 15:04:02,296 | INFO | 📑 Extraction → Consultant Avant-Vente Service | Casablanca (Maroc)
+2026-01-03 15:04:02,744 | INFO | ✅ Offre extraite: Consultant Avant-Vente Service | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:02,744 | INFO |    Missions: 0 items
+2026-01-03 15:04:02,745 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:02,745 | INFO |    Compétences tech: 1 items
+2026-01-03 15:04:03,246 | INFO | 📑 Extraction → Développeur Fullstack .NET /React /TS - Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:04:03,625 | INFO | ✅ Offre extraite: Développeur Fullstack .NET /React /TS - Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:03,627 | INFO |    Missions: 0 items
+2026-01-03 15:04:03,627 | INFO |    Qualifications: 5 items
+2026-01-03 15:04:03,628 | INFO |    Compétences tech: 1 items
+2026-01-03 15:04:04,128 | INFO | 📑 Extraction → Tech Lead / Chef de Projet Technique Full-Stack | Casablanca (Maroc)
+2026-01-03 15:04:04,516 | INFO | ✅ Offre extraite: Tech Lead / Chef de Projet Technique Full-Stack | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:04,517 | INFO |    Missions: 5 items
+2026-01-03 15:04:04,517 | INFO |    Qualifications: 5 items
+2026-01-03 15:04:04,517 | INFO |    Compétences tech: 3 items
+2026-01-03 15:04:05,020 | INFO | 📑 Extraction → Ingénieur DevOps - Django (F/H) | Casablanca (Maroc)
+2026-01-03 15:04:05,478 | INFO | ✅ Offre extraite: Ingénieur DevOps - Django (F/H) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:05,478 | INFO |    Missions: 0 items
+2026-01-03 15:04:05,478 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:05,478 | INFO |    Compétences tech: 5 items
+2026-01-03 15:04:05,980 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=devops&p=1
+2026-01-03 15:04:07,410 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=devops&p=2
+2026-01-03 15:04:08,874 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=devops&p=3
+2026-01-03 15:04:10,317 | INFO | 📄 Page 4 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=devops&p=4
+2026-01-03 15:04:10,722 | INFO | ✅ 30 offres trouvées pour 'devops'
+2026-01-03 15:04:10,722 | INFO | 📑 Extraction → Ingénieur DevOps (H/F) | Casablanca (Maroc)
+2026-01-03 15:04:11,175 | INFO | ✅ Offre extraite: Ingénieur DevOps (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:11,175 | INFO |    Missions: 0 items
+2026-01-03 15:04:11,175 | INFO |    Qualifications: 3 items
+2026-01-03 15:04:11,175 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:11,685 | INFO | 📑 Extraction → Consultant Devops AWS (H/F) | Rabat, Rabat-Salé-Kénitra, Maroc (Maroc)
+2026-01-03 15:04:12,107 | INFO | ✅ Offre extraite: Consultant Devops AWS (H/F) | Rabat, Rabat-Salé-Kénitra, Maroc (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:12,107 | INFO |    Missions: 6 items
+2026-01-03 15:04:12,107 | INFO |    Qualifications: 3 items
+2026-01-03 15:04:12,107 | INFO |    Compétences tech: 1 items
+2026-01-03 15:04:12,611 | INFO | 📑 Extraction → Ingénieur EndPoint Windows (Run, MRO, Sécurité, Projets) | Rabat ou Casablanca (Maroc)
+2026-01-03 15:04:13,062 | INFO | ✅ Offre extraite: Ingénieur EndPoint Windows (Run, MRO, Sécurité, Projets) | Rabat ou Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:13,062 | INFO |    Missions: 0 items
+2026-01-03 15:04:13,063 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:13,063 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:13,563 | INFO | 📑 Extraction → Ingénieur Package Expert (PSADT + App-V) | Rabat ou Casablanca (Maroc)
+2026-01-03 15:04:13,998 | INFO | ✅ Offre extraite: Ingénieur Package Expert (PSADT + App-V) | Rabat ou Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:13,999 | INFO |    Missions: 0 items
+2026-01-03 15:04:13,999 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:13,999 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:14,501 | INFO | 📑 Extraction → Project Manager CI/CD (EndPoint) | Rabat ou Casablanca (Maroc)
+2026-01-03 15:04:14,949 | INFO | ✅ Offre extraite: Project Manager CI/CD (EndPoint) | Rabat ou Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:14,950 | INFO |    Missions: 0 items
+2026-01-03 15:04:14,950 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:14,950 | INFO |    Compétences tech: 3 items
+2026-01-03 15:04:15,451 | INFO | 📑 Extraction → Dévelppeur/Intégrateur Dynatrace | Rabat (Maroc)
+2026-01-03 15:04:15,882 | INFO | ✅ Offre extraite: Dévelppeur/Intégrateur Dynatrace | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:15,883 | INFO |    Missions: 0 items
+2026-01-03 15:04:15,883 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:15,883 | INFO |    Compétences tech: 9 items
+2026-01-03 15:04:16,384 | INFO | 📑 Extraction → Responsable technique DevOps (H/F) | Casablanca (Maroc)
+2026-01-03 15:04:16,836 | INFO | ✅ Offre extraite: Responsable technique DevOps (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:16,836 | INFO |    Missions: 0 items
+2026-01-03 15:04:16,836 | INFO |    Qualifications: 5 items
+2026-01-03 15:04:16,836 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:17,348 | INFO | 📑 Extraction → Consultant technique Microsoft Dynamics 365 F&O | Casablanca (Maroc)
+2026-01-03 15:04:17,739 | INFO | ✅ Offre extraite: Consultant technique Microsoft Dynamics 365 F&O | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:17,739 | INFO |    Missions: 0 items
+2026-01-03 15:04:17,739 | INFO |    Qualifications: 6 items
+2026-01-03 15:04:17,740 | INFO |    Compétences tech: 4 items
+2026-01-03 15:04:18,241 | INFO | 📑 Extraction → Concepteur Développeur .Net (F/H) | Rabat (Maroc)
+2026-01-03 15:04:18,681 | INFO | ✅ Offre extraite: Concepteur Développeur .Net (F/H) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:18,682 | INFO |    Missions: 0 items
+2026-01-03 15:04:18,682 | INFO |    Qualifications: 4 items
+2026-01-03 15:04:18,682 | INFO |    Compétences tech: 5 items
+2026-01-03 15:04:19,184 | INFO | 📑 Extraction → Ingénieur Devops (F/H) | Technopolis (Maroc)
+2026-01-03 15:04:19,638 | INFO | ✅ Offre extraite: Ingénieur Devops (F/H) | Technopolis (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:19,638 | INFO |    Missions: 0 items
+2026-01-03 15:04:19,638 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:19,638 | INFO |    Compétences tech: 6 items
+2026-01-03 15:04:20,140 | INFO | 📑 Extraction → Expert Cloud | Casablanca (Maroc)
+2026-01-03 15:04:20,554 | INFO | ✅ Offre extraite: Expert Cloud | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:20,554 | INFO |    Missions: 0 items
+2026-01-03 15:04:20,555 | INFO |    Qualifications: 2 items
+2026-01-03 15:04:20,555 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:21,056 | INFO | 📑 Extraction → Tech lead PHP (H/F) | Casablanca (Maroc)
+2026-01-03 15:04:21,564 | INFO | ✅ Offre extraite: Tech lead PHP (H/F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:21,565 | INFO |    Missions: 0 items
+2026-01-03 15:04:21,565 | INFO |    Qualifications: 8 items
+2026-01-03 15:04:21,566 | INFO |    Compétences tech: 0 items
+2026-01-03 15:04:22,067 | INFO | 📑 Extraction → Ingénieur(e) QA (H/F) | Rabat (Maroc)
+2026-01-03 15:04:22,475 | INFO | ✅ Offre extraite: Ingénieur(e) QA (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:22,475 | INFO |    Missions: 0 items
+2026-01-03 15:04:22,475 | INFO |    Qualifications: 3 items
+2026-01-03 15:04:22,475 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:22,976 | INFO | 📑 Extraction → Release Manager Salesforce - Expert (H/F) | Rabat (Maroc)
+2026-01-03 15:04:23,379 | INFO | ✅ Offre extraite: Release Manager Salesforce - Expert (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:23,380 | INFO |    Missions: 0 items
+2026-01-03 15:04:23,380 | INFO |    Qualifications: 5 items
+2026-01-03 15:04:23,380 | INFO |    Compétences tech: 0 items
+2026-01-03 15:04:23,888 | INFO | 📑 Extraction → Ingénieur DevOps (F/H) | Casablanca (Maroc)
+2026-01-03 15:04:24,343 | INFO | ✅ Offre extraite: Ingénieur DevOps (F/H) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:24,343 | INFO |    Missions: 0 items
+2026-01-03 15:04:24,343 | INFO |    Qualifications: 0 items
+2026-01-03 15:04:24,344 | INFO |    Compétences tech: 2 items
+2026-01-03 15:04:24,845 | INFO | 📑 Extraction → Architecte Fonctionnel (F/H) | Casablanca (Maroc)
+2026-01-03 15:04:25,316 | INFO | ✅ Offre extraite: Architecte Fonctionnel (F/H) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:25,317 | INFO |    Missions: 0 items
+2026-01-03 15:04:25,317 | INFO |    Qualifications: 9 items
+2026-01-03 15:04:25,317 | INFO |    Compétences tech: 1 items
+2026-01-03 15:04:25,818 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=cloud+engineer&p=1
+2026-01-03 15:04:27,255 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=cloud+engineer&p=2
+2026-01-03 15:04:27,651 | INFO | ✅ 8 offres trouvées pour 'cloud engineer'
+2026-01-03 15:04:27,651 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=python+developer&p=1
+2026-01-03 15:04:29,083 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=python+developer&p=2
+2026-01-03 15:04:29,475 | INFO | ✅ 2 offres trouvées pour 'python developer'
+2026-01-03 15:04:29,476 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=java+developer&p=1
+2026-01-03 15:04:30,893 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=java+developer&p=2
+2026-01-03 15:04:31,289 | INFO | ✅ 4 offres trouvées pour 'java developer'
+2026-01-03 15:04:31,289 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=automation&p=1
+2026-01-03 15:04:32,711 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=automation&p=2
+2026-01-03 15:04:33,118 | INFO | ✅ 10 offres trouvées pour 'automation'
+2026-01-03 15:04:33,119 | INFO | 📑 Extraction → QA Automation Mobile IOS/Android/Back | Casablanca (Maroc)
+2026-01-03 15:04:33,565 | INFO | ✅ Offre extraite: QA Automation Mobile IOS/Android/Back | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:33,566 | INFO |    Missions: 0 items
+2026-01-03 15:04:33,566 | INFO |    Qualifications: 8 items
+2026-01-03 15:04:33,567 | INFO |    Compétences tech: 3 items
+2026-01-03 15:04:34,068 | INFO | 📑 Extraction → Test Lead (H/ F) | Casablanca (Maroc)
+2026-01-03 15:04:34,457 | INFO | ✅ Offre extraite: Test Lead (H/ F) | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:34,458 | INFO |    Missions: 0 items
+2026-01-03 15:04:34,458 | INFO |    Qualifications: 8 items
+2026-01-03 15:04:34,459 | INFO |    Compétences tech: 0 items
+2026-01-03 15:04:34,960 | INFO | 📑 Extraction → Systems Administrator | Sala al Jadida (Maroc)
+2026-01-03 15:04:35,357 | INFO | ✅ Offre extraite: Systems Administrator | Sala al Jadida (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:35,357 | INFO |    Missions: 0 items
+2026-01-03 15:04:35,357 | INFO |    Qualifications: 5 items
+2026-01-03 15:04:35,357 | INFO |    Compétences tech: 5 items
+2026-01-03 15:04:35,859 | INFO | 📑 Extraction → Consultant senior Ariba | Casablanca (Maroc)
+2026-01-03 15:04:36,268 | INFO | ✅ Offre extraite: Consultant senior Ariba | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:36,268 | INFO |    Missions: 7 items
+2026-01-03 15:04:36,268 | INFO |    Qualifications: 7 items
+2026-01-03 15:04:36,268 | INFO |    Compétences tech: 0 items
+2026-01-03 15:04:36,782 | INFO | 📑 Extraction → Admissions Coordinator - SHBM | Benguerir (Maroc)
+2026-01-03 15:04:37,217 | INFO | ✅ Offre extraite: Admissions Coordinator - SHBM | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:37,217 | INFO |    Missions: 0 items
+2026-01-03 15:04:37,217 | INFO |    Qualifications: 1 items
+2026-01-03 15:04:37,218 | INFO |    Compétences tech: 0 items
+2026-01-03 15:04:37,719 | INFO | 📑 Extraction → Product Owner – Solutions Cloud & CRM | Casablanca (Maroc)
+2026-01-03 15:04:38,128 | INFO | ✅ Offre extraite: Product Owner – Solutions Cloud & CRM | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-03 15:04:38,128 | INFO |    Missions: 0 items
+2026-01-03 15:04:38,128 | INFO |    Qualifications: 3 items
+2026-01-03 15:04:38,128 | INFO |    Compétences tech: 1 items
+2026-01-03 15:04:38,630 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=remote+developer&p=1
+2026-01-03 15:04:39,015 | INFO | ✅ 0 offres trouvées pour 'remote developer'
+2026-01-03 15:04:39,015 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=télétravail+développeur&p=1
+2026-01-03 15:04:39,448 | INFO | ✅ 0 offres trouvées pour 'télétravail développeur'
+2026-01-03 15:04:39,487 | INFO | 
+🎉 EXTRACTION TERMINÉE : 201 offres sauvegardées dans C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\rekrute_extraction_20260103_150439.json
+2026-01-03 15:04:39,487 | INFO | ⚡ Checkpoint final supprimé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\rekrute_extraction_checkpoint.json
+2026-01-04 17:45:33,425 | INFO | ⚡ Logging initialisé, les logs seront écrits dans le fichier et affichés à l'écran
+2026-01-04 17:45:33,426 | INFO | ⚡ Aucun checkpoint trouvé, démarrage depuis zéro
+2026-01-04 17:45:33,426 | INFO | 📄 Page 1 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=1
+2026-01-04 17:45:34,938 | INFO | 📄 Page 2 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=2
+2026-01-04 17:45:36,320 | INFO | 📄 Page 3 → https://www.rekrute.com/offres.html?st=d&keywordNew=1&jobLocation=RK&keyword=data+science&p=3
+2026-01-04 17:45:36,712 | INFO | ✅ 14 offres trouvées pour 'data science'
+2026-01-04 17:45:36,714 | INFO | 📑 Extraction → Senior Data Scientist | Casablanca (Maroc)
+2026-01-04 17:45:37,126 | INFO | ✅ Offre extraite: Senior Data Scientist | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:37,127 | INFO |    Missions: 10 items
+2026-01-04 17:45:37,127 | INFO |    Qualifications: 5 items
+2026-01-04 17:45:37,127 | INFO |    Compétences tech: 7 items
+2026-01-04 17:45:37,628 | INFO | 📑 Extraction → Data Scientist | Casablanca (Maroc)
+2026-01-04 17:45:38,016 | INFO | ✅ Offre extraite: Data Scientist | Casablanca (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:38,016 | INFO |    Missions: 10 items
+2026-01-04 17:45:38,016 | INFO |    Qualifications: 5 items
+2026-01-04 17:45:38,016 | INFO |    Compétences tech: 7 items
+2026-01-04 17:45:38,518 | INFO | 📑 Extraction → HPC System Administrator | Benguerir (Maroc)
+2026-01-04 17:45:38,925 | INFO | ✅ Offre extraite: HPC System Administrator | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:38,926 | INFO |    Missions: 0 items
+2026-01-04 17:45:38,926 | INFO |    Qualifications: 11 items
+2026-01-04 17:45:38,926 | INFO |    Compétences tech: 1 items
+2026-01-04 17:45:39,427 | INFO | 📑 Extraction → Data Scientist Angolphone (H/F) | Rabat (Maroc)
+2026-01-04 17:45:39,814 | INFO | ✅ Offre extraite: Data Scientist Angolphone (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:39,815 | INFO |    Missions: 0 items
+2026-01-04 17:45:39,815 | INFO |    Qualifications: 8 items
+2026-01-04 17:45:39,815 | INFO |    Compétences tech: 10 items
+2026-01-04 17:45:40,317 | INFO | 📑 Extraction → Data Scientist Angolphone (H/F) | Rabat (Maroc)
+2026-01-04 17:45:40,729 | INFO | ✅ Offre extraite: Data Scientist Angolphone (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:40,729 | INFO |    Missions: 0 items
+2026-01-04 17:45:40,729 | INFO |    Qualifications: 8 items
+2026-01-04 17:45:40,730 | INFO |    Compétences tech: 10 items
+2026-01-04 17:45:41,230 | INFO | 📑 Extraction → Full stack developer | Benguerir (Maroc)
+2026-01-04 17:45:41,627 | INFO | ✅ Offre extraite: Full stack developer | Benguerir (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:41,627 | INFO |    Missions: 0 items
+2026-01-04 17:45:41,627 | INFO |    Qualifications: 9 items
+2026-01-04 17:45:41,627 | INFO |    Compétences tech: 6 items
+2026-01-04 17:45:42,128 | INFO | 📑 Extraction → Data Analyst H/F | Rabat (Maroc)
+2026-01-04 17:45:42,554 | INFO | ✅ Offre extraite: Data Analyst H/F | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:42,554 | INFO |    Missions: 0 items
+2026-01-04 17:45:42,554 | INFO |    Qualifications: 5 items
+2026-01-04 17:45:42,554 | INFO |    Compétences tech: 4 items
+2026-01-04 17:45:43,056 | INFO | 📑 Extraction → Data Analyste | Rabat (Maroc)
+2026-01-04 17:45:43,403 | INFO | ✅ Offre extraite: Data Analyste | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:43,403 | INFO |    Missions: 0 items
+2026-01-04 17:45:43,403 | INFO |    Qualifications: 0 items
+2026-01-04 17:45:43,404 | INFO |    Compétences tech: 3 items
+2026-01-04 17:45:43,905 | INFO | 📑 Extraction → VA Programmer | Rabat (Maroc)
+2026-01-04 17:45:44,247 | INFO | ✅ Offre extraite: VA Programmer | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:44,247 | INFO |    Missions: 0 items
+2026-01-04 17:45:44,247 | INFO |    Qualifications: 4 items
+2026-01-04 17:45:44,248 | INFO |    Compétences tech: 7 items
+2026-01-04 17:45:44,749 | INFO | 📑 Extraction → Stagiaire en Data Science (H/F) | Rabat (Maroc)
+2026-01-04 17:45:45,111 | INFO | ✅ Offre extraite: Stagiaire en Data Science (H/F) | Rabat (Maroc) (Checkpoint sauvegardé)
+2026-01-04 17:45:45,112 | INFO |    Missions: 0 items
+2026-01-04 17:45:45,112 | INFO |    Qualifications: 4 items
+2026-01-04 17:45:45,112 | INFO |    Compétences tech: 3 items
+2026-01-04 17:45:45,613 | INFO | 📑 Extraction → Employability Data Analyst | Benguerir (Maroc)

@@ -1,0 +1,488 @@
+2026-01-06 13:29:36,990 - INFO - Connexion SQL Server établie.
+2026-01-06 13:29:36,996 - INFO - Use pytorch device_name: cpu
+2026-01-06 13:29:36,996 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 13:29:43,251 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 13:29:55,930 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 13:30:18,216 - INFO - 268 jobs vectorisés et mis à jour dans la base (vect=1).
+2026-01-06 13:30:18,236 - INFO - FAISS index construit avec 268 vecteurs.
+2026-01-06 13:30:18,252 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:30:18,478 - INFO - Création d'embeddings pour 1 textes.
+2026-01-06 13:30:18,716 - INFO - 1 candidats vectorisés et mis à jour dans la base (vect=1).
+2026-01-06 13:30:18,718 - INFO - FAISS index construit avec 1 vecteurs.
+2026-01-06 13:30:18,720 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:30:18,726 - INFO - Vectorisation terminée avec succès !
+2026-01-06 13:35:46,872 - INFO - Connexion SQL Server établie.
+2026-01-06 13:35:46,883 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:35:46,889 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:35:46,889 - ERROR - Erreur dans le pipeline de similarité : 'Int64Vector' object has no attribute 'astype'
+Traceback (most recent call last):
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\similarity.py", line 96, in main
+    compute_similarity_incremental(conn, job_index, cand_index)
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\similarity.py", line 41, in compute_similarity_incremental
+    job_ids = job_index.id_map.astype('int64') if hasattr(job_index, 'id_map') else np.arange(job_index.ntotal)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Int64Vector' object has no attribute 'astype'
+2026-01-06 13:40:01,838 - INFO - Connexion SQL Server établie.
+2026-01-06 13:40:01,838 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:40:01,838 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:42:21,620 - INFO - Connexion SQL Server établie.
+2026-01-06 13:42:21,620 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:42:21,620 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:42:21,620 - INFO - 268 jobs et 1 candidats à traiter.
+2026-01-06 13:50:27,689 - INFO - Connexion SQL Server établie.
+2026-01-06 13:50:27,689 - INFO - Use pytorch device_name: cpu
+2026-01-06 13:50:27,689 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 13:50:30,427 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 13:50:30,743 - INFO - 0 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 13:50:30,743 - INFO - Aucun job à vectoriser.
+2026-01-06 13:50:30,743 - INFO - 0 lignes récupérées pour la query: SELECT candidate_id, profil, skills, education, contract_type, experience FROM Candidats WHERE vect = 0
+2026-01-06 13:50:30,743 - INFO - Aucun candidat à vectoriser.
+2026-01-06 13:50:30,743 - INFO - Vectorisation terminée avec succès !
+2026-01-06 13:52:47,244 - INFO - Connexion SQL Server établie.
+2026-01-06 13:52:47,247 - INFO - Use pytorch device_name: cpu
+2026-01-06 13:52:47,247 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 13:52:50,151 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 13:52:50,470 - INFO - 0 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 13:52:50,470 - INFO - Aucun job à vectoriser.
+2026-01-06 13:52:50,483 - INFO - 0 lignes récupérées pour la query: SELECT candidate_id, profil, skills, education, contract_type, experience FROM Candidats WHERE vect = 0
+2026-01-06 13:52:50,483 - INFO - Aucun candidat à vectoriser.
+2026-01-06 13:52:50,485 - INFO - Vectorisation terminée avec succès !
+2026-01-06 13:53:01,549 - INFO - Connexion SQL Server établie.
+2026-01-06 13:53:01,551 - INFO - Use pytorch device_name: cpu
+2026-01-06 13:53:01,551 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 13:53:04,198 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 13:53:04,385 - INFO - 0 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 13:53:04,385 - INFO - Aucun job à vectoriser.
+2026-01-06 13:53:04,397 - INFO - 0 lignes récupérées pour la query: SELECT candidate_id, profil, skills, education, contract_type, experience FROM Candidats WHERE vect = 0
+2026-01-06 13:53:04,397 - INFO - Aucun candidat à vectoriser.
+2026-01-06 13:53:04,397 - INFO - Vectorisation terminée avec succès !
+2026-01-06 13:54:32,285 - INFO - Connexion SQL Server établie.
+2026-01-06 13:54:32,285 - INFO - Use pytorch device_name: cpu
+2026-01-06 13:54:32,285 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 13:54:35,307 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 13:54:35,702 - INFO - 268 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 13:54:35,740 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 13:54:56,220 - INFO - 268 jobs vectorisés et mis à jour dans la base (vect=1).
+2026-01-06 13:54:56,236 - INFO - FAISS index construit avec 268 vecteurs.
+2026-01-06 13:54:56,236 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:54:56,275 - INFO - 1 lignes récupérées pour la query: SELECT candidate_id, profil, skills, education, contract_type, experience FROM Candidats WHERE vect = 0
+2026-01-06 13:54:56,275 - INFO - Création d'embeddings pour 1 textes.
+2026-01-06 13:54:56,335 - INFO - 1 candidats vectorisés et mis à jour dans la base (vect=1).
+2026-01-06 13:54:56,335 - INFO - FAISS index construit avec 1 vecteurs.
+2026-01-06 13:54:56,337 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:54:56,339 - INFO - Vectorisation terminée avec succès !
+2026-01-06 13:55:04,634 - INFO - Connexion SQL Server établie.
+2026-01-06 13:55:04,694 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 13:55:04,723 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 13:55:04,724 - INFO - 268 jobs et 1 candidats à traiter pour similarité
+2026-01-06 14:20:18,803 - INFO - Connexion SQL Server établie.
+2026-01-06 14:20:18,803 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:20:18,803 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:20:19,234 - INFO - 268 jobs et 1 candidats récupérés depuis la base.
+2026-01-06 14:29:09,224 - INFO - Connexion SQL Server établie.
+2026-01-06 14:29:09,225 - WARNING - Fichier FAISS non trouvé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:29:09,225 - WARNING - Fichier FAISS non trouvé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:29:09,225 - INFO - Rien à calculer, un des index FAISS est vide.
+2026-01-06 14:29:09,225 - INFO - Pipeline de similarité terminé avec succès !
+2026-01-06 14:31:10,697 - INFO - Connexion SQL Server établie.
+2026-01-06 14:31:10,702 - INFO - Use pytorch device_name: cpu
+2026-01-06 14:31:10,702 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 14:31:13,672 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 14:31:14,374 - INFO - 268 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 14:31:14,410 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 14:31:26,818 - INFO - 268 jobs vectorisés et mis à jour (vect=1).
+2026-01-06 14:31:26,822 - INFO - FAISS index construit avec 268 vecteurs.
+2026-01-06 14:31:26,827 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:31:26,841 - INFO - 1 lignes récupérées pour la query: SELECT candidate_id, profil, skills, education, contract_type, experience FROM Candidats WHERE vect = 0
+2026-01-06 14:31:26,843 - INFO - Création d'embeddings pour 1 textes.
+2026-01-06 14:31:26,947 - INFO - 1 candidats vectorisés et mis à jour (vect=1).
+2026-01-06 14:31:26,948 - INFO - FAISS index construit avec 1 vecteurs.
+2026-01-06 14:31:26,949 - INFO - FAISS index sauvegardé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:31:26,951 - INFO - Vectorisation terminée avec succès !
+2026-01-06 14:31:49,084 - INFO - Connexion SQL Server établie.
+2026-01-06 14:31:49,099 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:31:49,100 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:31:49,101 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:35:41,301 - INFO - Connexion SQL Server établie.
+2026-01-06 14:35:41,308 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:35:41,309 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:35:41,314 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:39:04,439 - INFO - Connexion SQL Server établie.
+2026-01-06 14:39:04,443 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:39:04,444 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:39:04,448 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:39:51,639 - INFO - Connexion SQL Server établie.
+2026-01-06 14:39:51,645 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:39:51,645 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:39:51,649 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:41:01,773 - INFO - Connexion SQL Server établie.
+2026-01-06 14:41:01,779 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:41:01,780 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:41:01,783 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:44:22,094 - INFO - Connexion SQL Server établie.
+2026-01-06 14:44:22,101 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:44:22,103 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:44:22,107 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:46:14,642 - INFO - Connexion SQL Server établie.
+2026-01-06 14:46:14,647 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:46:14,648 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:46:14,651 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:50:44,779 - INFO - Connexion SQL Server établie.
+2026-01-06 14:50:44,786 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:50:44,787 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:50:44,791 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 15:14:34,837 - INFO - Connexion SQL Server établie.
+2026-01-06 15:14:34,841 - INFO - Use pytorch device_name: cpu
+2026-01-06 15:14:34,841 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 15:14:37,989 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 15:14:38,657 - INFO - 268 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 15:14:38,699 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 15:16:00,292 - INFO - Connexion SQL Server établie.
+2026-01-06 15:16:00,295 - INFO - Use pytorch device_name: cpu
+2026-01-06 15:16:00,295 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 15:16:03,383 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 15:16:03,693 - INFO - 268 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 15:16:03,724 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 15:16:06,745 - ERROR - Erreur lors de la vectorisation : [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 12582912 bytes.
+Traceback (most recent call last):
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 130, in main
+    job_embeddings, job_ids = process_jobs(conn, model)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 73, in process_jobs
+    embeddings = create_embeddings(df_jobs['text_for_embedding'].tolist(), model)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 42, in create_embeddings
+    return model.encode(texts, show_progress_bar=True, convert_to_numpy=True, normalize_embeddings=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 1094, in encode
+    out_features = self.forward(features, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 1175, in forward
+    input = module(input, **module_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\models\Transformer.py", line 262, in forward
+    outputs = self.auto_model(**trans_features, **kwargs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 1000, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 650, in forward
+    layer_outputs = layer_module(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\utils\deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 588, in forward
+    layer_output = apply_chunking_to_forward(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\pytorch_utils.py", line 257, in apply_chunking_to_forward
+    return forward_fn(*input_tensors)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 597, in feed_forward_chunk
+    layer_output = self.output(intermediate_output, attention_output)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 527, in forward
+    hidden_states = self.LayerNorm(hidden_states + input_tensor)
+                                   ~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 12582912 bytes.
+2026-01-06 15:16:30,764 - INFO - Connexion SQL Server établie.
+2026-01-06 15:16:30,767 - INFO - Use pytorch device_name: cpu
+2026-01-06 15:16:30,767 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 15:16:33,333 - INFO - Modèle all-MiniLM-L6-v2 chargé avec succès.
+2026-01-06 15:16:33,616 - INFO - 268 lignes récupérées pour la query: SELECT id, title, job_description, formation, contract_type, experience FROM Jobs WHERE vect = 0
+2026-01-06 15:16:33,654 - INFO - Création d'embeddings pour 268 textes.
+2026-01-06 15:16:34,617 - ERROR - Erreur lors de la vectorisation : [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 12582912 bytes.
+Traceback (most recent call last):
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 130, in main
+    job_embeddings, job_ids = process_jobs(conn, model)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 73, in process_jobs
+    embeddings = create_embeddings(df_jobs['text_for_embedding'].tolist(), model)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\recommendation_sys\vectorisation.py", line 42, in create_embeddings
+    return model.encode(texts, show_progress_bar=True, convert_to_numpy=True, normalize_embeddings=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 1094, in encode
+    out_features = self.forward(features, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 1175, in forward
+    input = module(input, **module_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\sentence_transformers\models\Transformer.py", line 262, in forward
+    outputs = self.auto_model(**trans_features, **kwargs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 1000, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 650, in forward
+    layer_outputs = layer_module(
+                    ^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\utils\deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 588, in forward
+    layer_output = apply_chunking_to_forward(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\pytorch_utils.py", line 257, in apply_chunking_to_forward
+    return forward_fn(*input_tensors)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 597, in feed_forward_chunk
+    layer_output = self.output(intermediate_output, attention_output)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\transformers\models\bert\modeling_bert.py", line 527, in forward
+    hidden_states = self.LayerNorm(hidden_states + input_tensor)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\modules\normalization.py", line 229, in forward
+    return F.layer_norm(
+           ^^^^^^^^^^^^^
+  File "C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\venv\Lib\site-packages\torch\nn\functional.py", line 2901, in layer_norm
+    return torch.layer_norm(
+           ^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 12582912 bytes.
+2026-01-06 16:00:20,320 | INFO | ============================================================
+2026-01-06 16:00:20,320 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS
+2026-01-06 16:00:20,322 | INFO | ============================================================
+2026-01-06 16:00:20,322 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:00:20,454 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:00:20,454 | INFO | \U0001f4e5 Chargement des index FAISS...
+2026-01-06 16:00:20,454 | INFO | \u2705 Données chargées: Jobs=268, Candidats=1
+2026-01-06 16:00:20,454 | INFO |    • IDs Jobs (5 premiers): [1, 2, 3, 4, 5]...
+2026-01-06 16:00:20,454 | INFO |    • IDs Candidats: [1]
+2026-01-06 16:00:20,454 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:00:20,454 | INFO |    • 0 recommandations déjà existantes
+2026-01-06 16:00:20,471 | INFO |    • Recherche des 20 jobs les plus similaires...
+2026-01-06 16:00:20,473 | INFO |       \u2705 Job 77: score=50.9%
+2026-01-06 16:00:20,475 | INFO |       \u2705 Job 166: score=50.64%
+2026-01-06 16:00:20,475 | INFO |       \u2705 Job 199: score=50.55%
+2026-01-06 16:00:20,475 | INFO |       \u2705 Job 221: score=50.35%
+2026-01-06 16:00:20,475 | INFO |       \u2705 Job 216: score=50.33%
+2026-01-06 16:00:20,479 | INFO |    \u2713 20 nouvelles recommandations ajoutées
+2026-01-06 16:00:20,479 | INFO | ============================================================
+2026-01-06 16:00:20,479 | INFO | \u2705 20 nouvelles recommandations générées
+2026-01-06 16:00:20,481 | INFO | \U0001f4c8 Total recommandations dans la base: 20
+2026-01-06 16:00:20,481 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:15:22,309 - INFO - Use pytorch device_name: cpu
+2026-01-06 16:15:22,309 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 16:15:26,751 - INFO - 268 jobs vectorisés et indexés FAISS.
+2026-01-06 16:15:26,790 - INFO - 1 candidats vectorisés et indexés FAISS.
+2026-01-06 16:15:26,793 - INFO - Vectorisation terminée avec succès.
+2026-01-06 16:18:05,377 - INFO - Use pytorch device_name: cpu
+2026-01-06 16:18:05,377 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 16:18:08,388 - INFO - Aucun job à vectoriser.
+2026-01-06 16:18:08,394 - INFO - Aucun candidat à vectoriser.
+2026-01-06 16:18:08,395 - INFO - Vectorisation terminée avec succès.
+2026-01-06 16:18:52,690 - INFO - Use pytorch device_name: cpu
+2026-01-06 16:18:52,690 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-06 16:18:56,895 - INFO - 268 jobs vectorisés et indexés FAISS.
+2026-01-06 16:18:56,931 - INFO - 1 candidats vectorisés et indexés FAISS.
+2026-01-06 16:18:56,932 - INFO - Vectorisation terminée avec succès.
+2026-01-06 16:19:02,402 | INFO | ============================================================
+2026-01-06 16:19:02,402 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS
+2026-01-06 16:19:02,402 | INFO | ============================================================
+2026-01-06 16:19:02,402 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:19:02,450 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:19:02,450 | INFO | \U0001f4e5 Chargement des index FAISS...
+2026-01-06 16:19:02,497 | INFO | \u2705 Données chargées: Jobs=268, Candidats=1
+2026-01-06 16:19:02,497 | INFO |    • IDs Jobs (5 premiers): [1, 2, 3, 4, 5]...
+2026-01-06 16:19:02,497 | INFO |    • IDs Candidats: [1]
+2026-01-06 16:19:02,497 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:19:02,513 | INFO |    • 20 recommandations déjà existantes
+2026-01-06 16:19:02,513 | INFO |    • Recherche des 20 jobs les plus similaires...
+2026-01-06 16:19:02,513 | INFO |       \u2705 Job 2: score=51.94%
+2026-01-06 16:19:02,513 | INFO |       \u2705 Job 4: score=51.86%
+2026-01-06 16:19:02,513 | INFO |       \u2705 Job 35: score=51.37%
+2026-01-06 16:19:02,513 | INFO |       \u2705 Job 46: score=51.19%
+2026-01-06 16:19:02,513 | INFO |       \u2705 Job 24: score=51.18%
+2026-01-06 16:19:02,528 | INFO |    \u2713 18 nouvelles recommandations ajoutées
+2026-01-06 16:19:02,529 | INFO | ============================================================
+2026-01-06 16:19:02,529 | INFO | \u2705 18 nouvelles recommandations générées
+2026-01-06 16:19:02,530 | INFO | \U0001f4c8 Total recommandations dans la base: 38
+2026-01-06 16:19:02,530 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:29:45,916 | INFO | ============================================================
+2026-01-06 16:29:45,916 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:29:45,916 | INFO | ============================================================
+2026-01-06 16:29:45,916 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:29:46,064 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:29:46,072 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:29:46,075 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:29:46,089 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:29:46,089 | INFO | ============================================================
+2026-01-06 16:29:46,089 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:29:46,089 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:30:04,845 | INFO | ============================================================
+2026-01-06 16:30:04,845 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:30:04,845 | INFO | ============================================================
+2026-01-06 16:30:04,845 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:30:04,925 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:30:04,925 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:30:04,925 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:30:04,925 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:30:04,925 | INFO | ============================================================
+2026-01-06 16:30:04,925 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:30:04,925 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:30:47,417 | INFO | ============================================================
+2026-01-06 16:30:47,420 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:30:47,420 | INFO | ============================================================
+2026-01-06 16:30:47,420 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:30:47,480 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:30:47,480 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:30:47,480 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:30:47,480 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:30:47,480 | INFO | ============================================================
+2026-01-06 16:30:47,480 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:30:47,480 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:34:33,657 | INFO | ============================================================
+2026-01-06 16:34:33,673 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:34:33,674 | INFO | ============================================================
+2026-01-06 16:34:33,674 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:34:33,807 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:34:33,807 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:34:33,807 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:34:33,823 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: C++ exception invalid vector subscript
+2026-01-06 16:34:33,823 | INFO | ============================================================
+2026-01-06 16:34:33,823 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:34:33,823 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:36:36,840 | INFO | ============================================================
+2026-01-06 16:36:36,840 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:36:36,840 | INFO | ============================================================
+2026-01-06 16:36:36,840 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:36:36,922 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:36:36,922 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:36:36,922 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:36:36,931 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: C++ exception invalid vector subscript
+2026-01-06 16:36:36,931 | INFO | ============================================================
+2026-01-06 16:36:36,931 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:36:36,931 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:42:08,609 | INFO | ============================================================
+2026-01-06 16:42:08,609 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:42:08,609 | INFO | ============================================================
+2026-01-06 16:42:08,609 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:42:08,698 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:42:08,708 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:42:08,708 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:42:08,719 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:42:08,721 | INFO | ============================================================
+2026-01-06 16:42:08,721 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:42:08,721 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:42:37,930 | INFO | ============================================================
+2026-01-06 16:42:37,930 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:42:37,930 | INFO | ============================================================
+2026-01-06 16:42:37,930 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:42:38,012 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:42:38,012 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:42:38,012 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:42:38,012 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:42:38,012 | INFO | ============================================================
+2026-01-06 16:42:38,012 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:42:38,012 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:43:29,374 | INFO | ============================================================
+2026-01-06 16:43:29,374 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS - TOP 20 par candidat
+2026-01-06 16:43:29,374 | INFO | ============================================================
+2026-01-06 16:43:29,374 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:43:29,437 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:43:29,439 | INFO | \u2705 Index FAISS chargés: Jobs=268, Candidats=1
+2026-01-06 16:43:29,439 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:43:29,441 | ERROR | \u274c Impossible de reconstruire le vecteur pour 1: Error in void __cdecl faiss::Index::reconstruct(__int64,float *) const at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\Index.cpp:54: reconstruct not implemented for this type of index
+2026-01-06 16:43:29,442 | INFO | ============================================================
+2026-01-06 16:43:29,442 | INFO | \u2705 0 recommandations générées au total
+2026-01-06 16:43:29,442 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !
+2026-01-06 16:43:54,950 | INFO | ============================================================
+2026-01-06 16:43:54,950 | INFO | \U0001f3af GÉNÉRATION DE RECOMMANDATIONS
+2026-01-06 16:43:54,950 | INFO | ============================================================
+2026-01-06 16:43:54,950 | INFO | \U0001f50c Connexion à la base de données...
+2026-01-06 16:43:55,013 | INFO | \u2705 Connecté à SQL Server
+2026-01-06 16:43:55,013 | INFO | \U0001f4e5 Chargement des index FAISS...
+2026-01-06 16:43:55,022 | INFO | \u2705 Données chargées: Jobs=268, Candidats=1
+2026-01-06 16:43:55,022 | INFO |    • IDs Jobs (5 premiers): [1, 2, 3, 4, 5]...
+2026-01-06 16:43:55,022 | INFO |    • IDs Candidats: [1]
+2026-01-06 16:43:55,022 | INFO | \U0001f464 Traitement du candidat 1...
+2026-01-06 16:43:55,022 | INFO |    • 0 recommandations déjà existantes
+2026-01-06 16:43:55,029 | INFO |    • Recherche des 20 jobs les plus similaires...
+2026-01-06 16:43:55,033 | INFO |       \u2705 Job 2: score=51.94%
+2026-01-06 16:43:55,033 | INFO |       \u2705 Job 4: score=51.86%
+2026-01-06 16:43:55,033 | INFO |       \u2705 Job 35: score=51.37%
+2026-01-06 16:43:55,033 | INFO |       \u2705 Job 46: score=51.19%
+2026-01-06 16:43:55,036 | INFO |       \u2705 Job 24: score=51.18%
+2026-01-06 16:43:55,041 | INFO |    \u2713 20 nouvelles recommandations ajoutées
+2026-01-06 16:43:55,041 | INFO | ============================================================
+2026-01-06 16:43:55,041 | INFO | \u2705 20 nouvelles recommandations générées
+2026-01-06 16:43:55,041 | INFO | \U0001f4c8 Total recommandations dans la base: 20
+2026-01-06 16:43:55,041 | INFO | \U0001f389 OPÉRATION TERMINÉE AVEC SUCCÈS !

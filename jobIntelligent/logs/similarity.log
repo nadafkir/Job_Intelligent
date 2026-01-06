@@ -1,0 +1,6 @@
+2026-01-06 14:56:12,467 - INFO - Connexion SQL Server établie.
+2026-01-06 14:56:12,475 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:56:12,478 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index
+2026-01-06 14:56:12,480 - INFO - 268 jobs et 1 candidats à traiter pour similarité.
+2026-01-06 14:57:57,684 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\jobs.index
+2026-01-06 14:57:57,687 - INFO - FAISS index chargé : C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\Faiss_vectors\candidates.index

@@ -1,0 +1,668 @@
+[
+    {
+        "job_id": "1a2a4f6cc2fa08db",
+        "title": "Data Scientist",
+        "company": "lafargeholcim",
+        "location": "Settat",
+        "link": "https://ma.indeed.com/viewjob?jk=1a2a4f6cc2fa08db",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.295697"
+    },
+    {
+        "job_id": "50e7ae08b863779c",
+        "title": "Cadre Informatique",
+        "company": "SADET",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=50e7ae08b863779c",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.338467"
+    },
+    {
+        "job_id": "a7a4a4ee5082d8d3",
+        "title": "Data Lead",
+        "company": "PETIT FORESTIER DIGITAL SOLUTIONS",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=a7a4a4ee5082d8d3",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.389443"
+    },
+    {
+        "job_id": "0f1e2d3c4b5a6978",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=0f1e2d3c4b5a6978",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.447781"
+    },
+    {
+        "job_id": "5c6227a6cd4f4d6a",
+        "title": "Laravel Developer",
+        "company": "Fincon SARL",
+        "location": "Nador",
+        "link": "https://ma.indeed.com/viewjob?jk=5c6227a6cd4f4d6a",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.502475"
+    },
+    {
+        "job_id": "b2edbb3445dd2574",
+        "title": "Life Science -Internship Program",
+        "company": "Capgemini",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=b2edbb3445dd2574",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:35.573800"
+    },
+    {
+        "job_id": "b26720046a741964",
+        "title": "Powertrain Mechanical - Internship Program",
+        "company": "Capgemini",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=b26720046a741964",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:47.507122"
+    },
+    {
+        "job_id": "456789abcdef0123",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=456789abcdef0123",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:47.549166"
+    },
+    {
+        "job_id": "6a2876830a4d45e9",
+        "title": "Talent Acquisition-Internship Program",
+        "company": "Capgemini",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=6a2876830a4d45e9",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:47.614618"
+    },
+    {
+        "job_id": "0704c60eab88525e",
+        "title": "Responsable Commercial BtoB – Marché français",
+        "company": "Yudou RH",
+        "location": "Agadir",
+        "link": "https://ma.indeed.com/viewjob?jk=0704c60eab88525e",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:58.971243"
+    },
+    {
+        "job_id": "d9f35bd68036bcfb",
+        "title": "Stagiaire Data (H/F)",
+        "company": "Salafin",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=d9f35bd68036bcfb",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.030251"
+    },
+    {
+        "job_id": "3c64089c0cd99c24",
+        "title": "Business analyst",
+        "company": "AGH DATA AGENCY HOLDING",
+        "location": "Remote",
+        "link": "https://ma.indeed.com/viewjob?jk=3c64089c0cd99c24",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.080497"
+    },
+    {
+        "job_id": "96f7a4240c9b0018",
+        "title": "Controleur de gestion",
+        "company": "PROMAMEC",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=96f7a4240c9b0018",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.189598"
+    },
+    {
+        "job_id": "61f9900fd18d4172",
+        "title": "Administrateur de ventes_Berrechid",
+        "company": "Dama Services",
+        "location": "Berrechid",
+        "link": "https://ma.indeed.com/viewjob?jk=61f9900fd18d4172",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.239929"
+    },
+    {
+        "job_id": "890abcdef0123456",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=890abcdef0123456",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.303153"
+    },
+    {
+        "job_id": "4a33e09b4aa90115",
+        "title": "Technicien IT sénior",
+        "company": "accytime",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=4a33e09b4aa90115",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.353751"
+    },
+    {
+        "job_id": "2c8d6e19d9a69205",
+        "title": "E-Commerce Specialist",
+        "company": "Maison de maa",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=2c8d6e19d9a69205",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.403892"
+    },
+    {
+        "job_id": "f743053f4cd11d5c",
+        "title": "Ingénieur Data & Support SI Essais",
+        "company": "ALTEN",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=f743053f4cd11d5c",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.455717"
+    },
+    {
+        "job_id": "0723670e7ee35a30",
+        "title": "Cadres d'Instructions",
+        "company": "Talentmind",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=0723670e7ee35a30",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.560010"
+    },
+    {
+        "job_id": "2f9bb08ccb1827ed",
+        "title": "DATA LEAD (H/F)",
+        "company": "Fédération Royale Marocaine de Football",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=2f9bb08ccb1827ed",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.611453"
+    },
+    {
+        "job_id": "745d6e1cacf1b7d0",
+        "title": "AUDITEUR (H/F)",
+        "company": "RECRUITMENT CONSULTANT AT IFCAR",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=745d6e1cacf1b7d0",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.659300"
+    },
+    {
+        "job_id": "25b27e3c60e31ea0",
+        "title": "Approvisionneur",
+        "company": "Expleo",
+        "location": "Kénitra",
+        "link": "https://ma.indeed.com/viewjob?jk=25b27e3c60e31ea0",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.720248"
+    },
+    {
+        "job_id": "2cade022284094b3",
+        "title": "Stage – Consultant Junior Supply Chain (H/F)",
+        "company": "Deloitte",
+        "location": "Maroc",
+        "link": "https://ma.indeed.com/viewjob?jk=2cade022284094b3",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:26:59.767730"
+    },
+    {
+        "job_id": "03a35dce9a315cd8",
+        "title": "Tech Lead SQL/Python | Devoteam Maroc Nearshore",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=03a35dce9a315cd8",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.531010"
+    },
+    {
+        "job_id": "426b3f9d7c4781cf",
+        "title": "VO Engineers CHASSIS|PLASTICS|MECHATRONICS (Cost saving)",
+        "company": "Expleo",
+        "location": "Tanger",
+        "link": "https://ma.indeed.com/viewjob?jk=426b3f9d7c4781cf",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.580982"
+    },
+    {
+        "job_id": "7e1d988248352b3a",
+        "title": "Ingénieur Optimisation Radio 2G/3G/4G (H/F)",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=7e1d988248352b3a",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.634171"
+    },
+    {
+        "job_id": "670a30e46a882ad9",
+        "title": "Ingénieur Planification Radio 5G (H/F)",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=670a30e46a882ad9",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.675536"
+    },
+    {
+        "job_id": "9d02b581f7ac9659",
+        "title": "Ingénieur Optimisation RF 5G (H/F)",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=9d02b581f7ac9659",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.723145"
+    },
+    {
+        "job_id": "f0e74146cd97ced1",
+        "title": "CHARGÉ MARKETING DIGITAL, COMMUNICATION",
+        "company": "Secondwork",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=f0e74146cd97ced1",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.767240"
+    },
+    {
+        "job_id": "9225e70643f33ec2",
+        "title": "Agent Qualité Audio – Centres d’Appel",
+        "company": "H&A group",
+        "location": "Tanger-Medina",
+        "link": "https://ma.indeed.com/viewjob?jk=9225e70643f33ec2",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.831017"
+    },
+    {
+        "job_id": "f1e2d3c4b5a67890",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=f1e2d3c4b5a67890",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.876389"
+    },
+    {
+        "job_id": "99cbdb59d1cf116e",
+        "title": "Responsable Administratif et Financier (H/F)",
+        "company": "FMCGapps.com",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=99cbdb59d1cf116e",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.923554"
+    },
+    {
+        "job_id": "487754491408fa25",
+        "title": "Media Buyer Junior (On-site / Full-time)",
+        "company": "Customer Obsession",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=487754491408fa25",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:03.986910"
+    },
+    {
+        "job_id": "cb954b274f88f3bc",
+        "title": "Developpeur Senior- Expérience exigé",
+        "company": "NO LIMITS TRAVEL DMC",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=cb954b274f88f3bc",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:04.033939"
+    },
+    {
+        "job_id": "a3c0ee70c0552450",
+        "title": "Talent Acquisition Analyst (Fixed-Term Contract)",
+        "company": "Dell",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=a3c0ee70c0552450",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:11.064445"
+    },
+    {
+        "job_id": "105e6cc86441a8d2",
+        "title": "Analyste en tests d’intrusion (Pentester) – Certifié DGSSI",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=105e6cc86441a8d2",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:11.124567"
+    },
+    {
+        "job_id": "fedcba9876543210",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=fedcba9876543210",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:14.818677"
+    },
+    {
+        "job_id": "4be3bfd473c97b34",
+        "title": "Manufacturing & Process Development Engineer",
+        "company": "TE Connectivity",
+        "location": "Tanger",
+        "link": "https://ma.indeed.com/viewjob?jk=4be3bfd473c97b34",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:57.145519"
+    },
+    {
+        "job_id": "a53d35a8665b15f9",
+        "title": "Java Developer – Spring Boot",
+        "company": "Customer Obsession",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=a53d35a8665b15f9",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:57.247439"
+    },
+    {
+        "job_id": "56ac05abd9823c4e",
+        "title": "Assistante administrative – Stage pré-embauche - Marrakech",
+        "company": "CloudLink",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=56ac05abd9823c4e",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:57.303287"
+    },
+    {
+        "job_id": "8e11a9847cf7641a",
+        "title": "Stage - Assistant(e) RH",
+        "company": "Customer Obsession",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=8e11a9847cf7641a",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:27:57.346796"
+    },
+    {
+        "job_id": "37ed5dd926e9e422",
+        "title": "Enseignant Génie Informatique et Intelligence Artificielle",
+        "company": "EHES",
+        "location": "Hay-Hassani",
+        "link": "https://ma.indeed.com/viewjob?jk=37ed5dd926e9e422",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:34.515159"
+    },
+    {
+        "job_id": "8d112e5ccc9d0a0c",
+        "title": "Responsable Automatisation et Intelligence Artificielle (F/H)",
+        "company": "TARGETUP CONSULTING",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=8d112e5ccc9d0a0c",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:34.565709"
+    },
+    {
+        "job_id": "123456789abcdef0",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=123456789abcdef0",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:34.621731"
+    },
+    {
+        "job_id": "1464cee53d5d0286",
+        "title": "Digital Manager",
+        "company": "Ai2mag",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=1464cee53d5d0286",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:34.675006"
+    },
+    {
+        "job_id": "0339980a2eafeac1",
+        "title": "Spécialiste Production Créative – IA & Contenu Social (H/F) – Dar Bouazza",
+        "company": "NMS Investment",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=0339980a2eafeac1",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:34.728365"
+    },
+    {
+        "job_id": "ea02b0e2ab1894ff",
+        "title": "Full Stack / Back-End Developer Intern",
+        "company": "Inspirigence",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=ea02b0e2ab1894ff",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:46.774817"
+    },
+    {
+        "job_id": "00df6bf5674f72fc",
+        "title": "AI Engineer – AI / RAG – RAG architectures & AI optimization",
+        "company": "LEGAL IQ",
+        "location": "Maroc",
+        "link": "https://ma.indeed.com/viewjob?jk=00df6bf5674f72fc",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:46.848116"
+    },
+    {
+        "job_id": "25c71707136e1309",
+        "title": "AI Engineer – Computer Vision / OCR – Doc processing & OCR pipelines",
+        "company": "LEGAL IQ",
+        "location": "Maroc",
+        "link": "https://ma.indeed.com/viewjob?jk=25c71707136e1309",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:46.965350"
+    },
+    {
+        "job_id": "c281a36079e11441",
+        "title": "Full Stack Developer JS - EdTech",
+        "company": "Paradox",
+        "location": "Maroc",
+        "link": "https://ma.indeed.com/viewjob?jk=c281a36079e11441",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:47.012123"
+    },
+    {
+        "job_id": "fb22cf4be277a92d",
+        "title": "Safety Engineer",
+        "company": "Capgemini",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=fb22cf4be277a92d",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:47.065007"
+    },
+    {
+        "job_id": "1d53df30d13cf3d8",
+        "title": "Solutions Engineer",
+        "company": "Cisco Systems",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=1d53df30d13cf3d8",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:47.112721"
+    },
+    {
+        "job_id": "f32792ac9b87133c",
+        "title": "DÉVELOPPEUR FULL-STACK & INTÉGRATEUR ZOHO",
+        "company": "Fairup",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=f32792ac9b87133c",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:58.746849"
+    },
+    {
+        "job_id": "e86af8dc62995ac0",
+        "title": "Stagiaire pré-embauche_Consultant Technico-Fonctionnel Microsoft Dynamics 365 CRM & Power Platform",
+        "company": "INETUM",
+        "location": "Maroc",
+        "link": "https://ma.indeed.com/viewjob?jk=e86af8dc62995ac0",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:58.795543"
+    },
+    {
+        "job_id": "57f0ae18ede98b7d",
+        "title": "Stagiaire pré-embauche_Consultant Technico-Fonctionnel Microsoft Dynamics 365 CRM",
+        "company": "INETUM",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=57f0ae18ede98b7d",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:58.861189"
+    },
+    {
+        "job_id": "f075fcfadb98ca5b",
+        "title": "Stagiaire Community Manager",
+        "company": "FLYING SALES",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=f075fcfadb98ca5b",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:58.911371"
+    },
+    {
+        "job_id": "4c091afe35f6f7ba",
+        "title": "Créateur, Créatrice de contenus digital",
+        "company": "GAIA MÉDIAS",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=4c091afe35f6f7ba",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:58.955313"
+    },
+    {
+        "job_id": "0e826320b7b72b24",
+        "title": "Commercial Porteur de Projet",
+        "company": "Medeclipse",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=0e826320b7b72b24",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.002933"
+    },
+    {
+        "job_id": "008911dccc618551",
+        "title": "GRAPHISTE DESIGNER",
+        "company": "UNITED COM",
+        "location": "Sidi Belyout",
+        "link": "https://ma.indeed.com/viewjob?jk=008911dccc618551",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.064914"
+    },
+    {
+        "job_id": "3f93df00c75e1063",
+        "title": "Nous recrutons Chargé(e) de marketing digital et réseaux sociaux",
+        "company": "UsWebPixel",
+        "location": "Tanger-Medina",
+        "link": "https://ma.indeed.com/viewjob?jk=3f93df00c75e1063",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.112208"
+    },
+    {
+        "job_id": "f3b606b46745ad2a",
+        "title": "Créateur de contenu ia &community manager (h/f)",
+        "company": "DEUTSCHMANN",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=f3b606b46745ad2a",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.164639"
+    },
+    {
+        "job_id": "90ff1c279570e31f",
+        "title": "? SBMAAC recrute des Commerciaux (Commission) – Maroc & International (Remote possible)",
+        "company": "S B SOLUTIONS MA",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=90ff1c279570e31f",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.315743"
+    },
+    {
+        "job_id": "1be3ace456361e8b",
+        "title": "Délégué médical Casablanca",
+        "company": "DocIA",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=1be3ace456361e8b",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.435225"
+    },
+    {
+        "job_id": "0af9b9488c60813d",
+        "title": "Responsable Marketing & Business Development - TARGETUP CONSULTING",
+        "company": "TARGETUP CONSULTING",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=0af9b9488c60813d",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:29:59.486155"
+    },
+    {
+        "job_id": "8f5486e3a840cabe",
+        "title": "Développeur(euse) Drupal Senior",
+        "company": "Devoteam",
+        "location": "Rabat",
+        "link": "https://ma.indeed.com/viewjob?jk=8f5486e3a840cabe",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:30:11.488131"
+    },
+    {
+        "job_id": "a1b2c3d4e5f67890",
+        "title": "",
+        "company": "",
+        "location": "",
+        "link": "https://ma.indeed.com/viewjob?jk=a1b2c3d4e5f67890",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:30:11.533955"
+    },
+    {
+        "job_id": "c4d406cb70117606",
+        "title": "Finance Controlling Intern",
+        "company": "ROMEU",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=c4d406cb70117606",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:30:33.744853"
+    },
+    {
+        "job_id": "ac9764445e09280e",
+        "title": "SALES ANALYSTE",
+        "company": "DISTRIBUTION",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=ac9764445e09280e",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:30:33.792051"
+    },
+    {
+        "job_id": "04f4a60b7df75385",
+        "title": "Software Developer",
+        "company": "P&L ENTREPRISES",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=04f4a60b7df75385",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:49.770113"
+    },
+    {
+        "job_id": "444df5247f257ef3",
+        "title": "Web & Mobile Application Developer",
+        "company": "CITY PARCOURS",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=444df5247f257ef3",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:49.872512"
+    },
+    {
+        "job_id": "173a0067b3f487bf",
+        "title": "Payments Platform Developer",
+        "company": "Software Business",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=173a0067b3f487bf",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:50.028133"
+    },
+    {
+        "job_id": "90fd10e1ab26c509",
+        "title": "Talent WordPress Junior – Stage Pré-embauche",
+        "company": "Software Business",
+        "location": "Marrakech",
+        "link": "https://ma.indeed.com/viewjob?jk=90fd10e1ab26c509",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:50.080129"
+    },
+    {
+        "job_id": "0aebe384315109a3",
+        "title": "Unity Developer",
+        "company": "SHANAB GAMES",
+        "location": "Casablanca",
+        "link": "https://ma.indeed.com/viewjob?jk=0aebe384315109a3",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:50.189724"
+    },
+    {
+        "job_id": "3087269b06e0b198",
+        "title": "RPA Engineer",
+        "company": "Fincon SARL",
+        "location": "Nador",
+        "link": "https://ma.indeed.com/viewjob?jk=3087269b06e0b198",
+        "source": "indeed",
+        "scraped_at": "2026-01-03T20:32:50.315320"
+    }
+]

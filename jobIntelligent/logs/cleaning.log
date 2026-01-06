@@ -1,0 +1,406 @@
+
+================================================================================
+2026-01-04 17:33:08,985 - INFO - 
+📅 SESSION DU 2026-01-04 17:33:08
+
+2026-01-04 17:33:08,987 - INFO - 🚀 DÉMARRAGE DU TRAITEMENT DES OFFRES
+2026-01-04 17:33:08,987 - INFO - 📁 Dossier des données: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data
+2026-01-04 17:33:08,987 - INFO - 📁 Dossier des logs: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs
+2026-01-04 17:33:08,988 - INFO - 📄 Fichier d'entrée: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-04 17:33:08,988 - INFO - 💾 Fichier de sortie: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-04 17:33:08,988 - INFO - 📝 Fichier log: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+2026-01-04 17:33:08,989 - INFO - 
+📖 Chargement des données depuis C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-04 17:33:09,013 - INFO - ✅ 268 offres chargées
+2026-01-04 17:33:09,013 - INFO - 
+⚙️  FILTRAGE DES OFFRES...
+2026-01-04 17:33:09,014 - INFO -    • Avant filtrage: 268 offres
+2026-01-04 17:33:09,014 - INFO -    • Après filtrage: 268 offres
+2026-01-04 17:33:09,014 - INFO -    • Offres supprimées: 0
+2026-01-04 17:33:09,014 - INFO - 
+⚙️  TRAITEMENT DES OFFRES...
+2026-01-04 17:33:09,029 - INFO -    • Traité 50/268 offres...
+2026-01-04 17:33:09,036 - INFO -    • Traité 100/268 offres...
+2026-01-04 17:33:09,046 - INFO -    • Traité 150/268 offres...
+2026-01-04 17:33:09,052 - INFO -    • Traité 200/268 offres...
+2026-01-04 17:33:09,059 - INFO -    • Traité 250/268 offres...
+2026-01-04 17:33:09,063 - INFO -    • Traité 268/268 offres...
+2026-01-04 17:33:09,063 - INFO - ✅ 268 offres traitées
+2026-01-04 17:33:09,063 - INFO - 
+💾 Sauvegarde des résultats dans C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-04 17:33:09,075 - INFO - ✅ Fichier sauvegardé avec succès
+2026-01-04 17:33:09,075 - INFO - 
+📊 STATISTIQUES DU TRAITEMENT
+2026-01-04 17:33:09,075 - INFO - --------------------------------------------------
+2026-01-04 17:33:09,075 - INFO - 📈 INFORMATIONS GÉNÉRALES:
+2026-01-04 17:33:09,077 - INFO -    • Date: 2026-01-04 17:33:09
+2026-01-04 17:33:09,077 - INFO -    • Offres initiales: 268
+2026-01-04 17:33:09,077 - INFO -    • Offres après filtrage: 268
+2026-01-04 17:33:09,077 - INFO -    • Offres supprimées: 0
+2026-01-04 17:33:09,077 - INFO - 
+📍 RÉPARTITION PAR SOURCE:
+2026-01-04 17:33:09,078 - INFO -    • Indeed    :   67 ( 25.0%)
+2026-01-04 17:33:09,078 - INFO -    • Rekrute   :  201 ( 75.0%)
+2026-01-04 17:33:09,078 - INFO - 
+📌 STATISTIQUES INDEED (67 offres):
+2026-01-04 17:33:09,078 - INFO - 📍 Work_mode:
+2026-01-04 17:33:09,078 - INFO -    • remote    :    6 (  9.0%)
+2026-01-04 17:33:09,078 - INFO -    • hybrid    :    4 (  6.0%)
+2026-01-04 17:33:09,078 - INFO -    • on-site   :    5 (  7.5%)
+2026-01-04 17:33:09,079 - INFO -    • null      :   52 ( 77.6%)
+2026-01-04 17:33:09,079 - INFO - 
+📝 Contract_type:
+2026-01-04 17:33:09,079 - INFO -    • CDI         :   18 ( 26.9%)
+2026-01-04 17:33:09,079 - INFO -    • FREELANCE   :    1 (  1.5%)
+2026-01-04 17:33:09,079 - INFO -    • INTERIM     :    1 (  1.5%)
+2026-01-04 17:33:09,079 - INFO -    • INTERN      :   20 ( 29.9%)
+2026-01-04 17:33:09,079 - INFO -    • null        :   27 ( 40.3%)
+2026-01-04 17:33:09,079 - INFO - 
+📋 STATISTIQUES TOUTES SOURCES (268 offres):
+2026-01-04 17:33:09,080 - INFO - 📍 Champs remplis:
+2026-01-04 17:33:09,080 - INFO -    • work_mode           :   15 (  5.6%)
+2026-01-04 17:33:09,080 - INFO -    • contract_type       :   40 ( 14.9%)
+2026-01-04 17:33:09,080 - INFO -    • missions_qualification:  268 (100.0%)
+2026-01-04 17:33:09,080 - INFO -    • publication_date    :  198 ( 73.9%)
+2026-01-04 17:33:09,080 - INFO - 
+🔍 EXEMPLE D'OFFRE TRAITÉE:
+2026-01-04 17:33:09,080 - INFO -    • ID: 1a2a4f6cc2fa08db
+2026-01-04 17:33:09,080 - INFO -    • Source: Indeed
+2026-01-04 17:33:09,081 - INFO -    • Titre: data scientist
+2026-01-04 17:33:09,081 - INFO -    • Work_mode: None
+2026-01-04 17:33:09,081 - INFO -    • Contract_type: None
+2026-01-04 17:33:09,081 - INFO -    • Publication_date: None
+2026-01-04 17:33:09,081 - INFO -    • Missions (longueur): 651 caractères
+2026-01-04 17:33:09,081 - INFO -    • Missions (extrait): experienced leadership optimization effectiveness capability statistics. analytical interpreting suc...
+2026-01-04 17:33:09,081 - INFO - 
+🎉 TRAITEMENT TERMINÉ AVEC SUCCÈS!
+2026-01-04 17:33:09,081 - INFO - 📁 Fichiers générés:
+2026-01-04 17:33:09,081 - INFO -    • C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-04 17:33:09,082 - INFO -    • Log ajouté à: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+
+================================================================================
+2026-01-05 13:46:18,570 - INFO - 
+📅 SESSION DU 2026-01-05 13:46:18
+
+2026-01-05 13:46:18,570 - INFO - 🚀 DÉMARRAGE DU TRAITEMENT DES OFFRES
+2026-01-05 13:46:18,570 - INFO - 📁 Dossier des données: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data
+2026-01-05 13:46:18,570 - INFO - 📁 Dossier des logs: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs
+2026-01-05 13:46:18,570 - INFO - 📄 Fichier d'entrée: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 13:46:18,570 - INFO - 💾 Fichier de sortie: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 13:46:18,576 - INFO - 📝 Fichier log: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+2026-01-05 13:46:18,576 - INFO - 
+🔍 CONFIGURATION DÉTECTION:
+2026-01-05 13:46:18,576 - INFO -    • Mots-clés IT: 217 termes
+2026-01-05 13:46:18,576 - INFO -    • Mots-clés rôles: 31 termes
+2026-01-05 13:46:18,576 - INFO - 
+📖 Chargement des données depuis C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 13:46:18,624 - INFO - ✅ 268 offres chargées
+2026-01-05 13:46:18,624 - INFO - 
+⚙️  FILTRAGE DES OFFRES...
+2026-01-05 13:46:18,624 - INFO -    • Avant filtrage: 268 offres
+2026-01-05 13:46:18,624 - INFO -    • Après filtrage: 268 offres
+2026-01-05 13:46:18,633 - INFO -    • Offres supprimées: 0
+2026-01-05 13:46:18,633 - INFO - 
+⚙️  TRAITEMENT DES OFFRES...
+2026-01-05 13:46:19,025 - INFO -    • Traité 50/268 offres...
+2026-01-05 13:46:19,262 - INFO -    • Traité 100/268 offres...
+2026-01-05 13:46:19,551 - INFO -    • Traité 150/268 offres...
+2026-01-05 13:46:19,767 - INFO -    • Traité 200/268 offres...
+2026-01-05 13:46:20,009 - INFO -    • Traité 250/268 offres...
+2026-01-05 13:46:20,108 - INFO -    • Traité 268/268 offres...
+2026-01-05 13:46:20,108 - INFO - ✅ 268 offres traitées
+2026-01-05 13:46:20,108 - INFO - 
+💾 Sauvegarde des résultats dans C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 13:46:20,169 - INFO - ✅ Fichier sauvegardé avec succès
+2026-01-05 13:46:20,175 - INFO - 
+📊 STATISTIQUES DU TRAITEMENT
+2026-01-05 13:46:20,175 - INFO - --------------------------------------------------
+2026-01-05 13:46:20,176 - INFO - 📈 INFORMATIONS GÉNÉRALES:
+2026-01-05 13:46:20,176 - INFO -    • Date: 2026-01-05 13:46:20
+2026-01-05 13:46:20,176 - INFO -    • Offres initiales: 268
+2026-01-05 13:46:20,176 - INFO -    • Offres après filtrage: 268
+2026-01-05 13:46:20,176 - INFO -    • Offres supprimées: 0
+2026-01-05 13:46:20,176 - INFO - 
+📍 RÉPARTITION PAR SOURCE:
+2026-01-05 13:46:20,179 - INFO -    • Indeed    :   67 ( 25.0%)
+2026-01-05 13:46:20,179 - INFO -    • Rekrute   :  201 ( 75.0%)
+2026-01-05 13:46:20,179 - INFO - 
+📌 STATISTIQUES INDEED (67 offres):
+2026-01-05 13:46:20,179 - INFO - 📍 Work_mode:
+2026-01-05 13:46:20,179 - INFO -    • remote    :    6 (  9.0%)
+2026-01-05 13:46:20,179 - INFO -    • hybrid    :    4 (  6.0%)
+2026-01-05 13:46:20,183 - INFO -    • on-site   :    5 (  7.5%)
+2026-01-05 13:46:20,184 - INFO -    • null      :   52 ( 77.6%)
+2026-01-05 13:46:20,184 - INFO - 
+📝 Contract_type:
+2026-01-05 13:46:20,184 - INFO -    • CDI         :   18 ( 26.9%)
+2026-01-05 13:46:20,184 - INFO -    • FREELANCE   :    1 (  1.5%)
+2026-01-05 13:46:20,184 - INFO -    • INTERIM     :    1 (  1.5%)
+2026-01-05 13:46:20,184 - INFO -    • INTERN      :   20 ( 29.9%)
+2026-01-05 13:46:20,184 - INFO -    • null        :   27 ( 40.3%)
+2026-01-05 13:46:20,184 - INFO - 
+📋 STATISTIQUES TOUTES SOURCES (268 offres):
+2026-01-05 13:46:20,184 - INFO - 📍 Champs remplis:
+2026-01-05 13:46:20,184 - INFO -    • Work Mode           :   15 (  5.6%)
+2026-01-05 13:46:20,184 - INFO -    • Contract Type       :   40 ( 14.9%)
+2026-01-05 13:46:20,184 - INFO -    • Missions Qualification:  268 (100.0%)
+2026-01-05 13:46:20,184 - INFO -    • Publication Date    :  198 ( 73.9%)
+2026-01-05 13:46:20,190 - INFO -    • Detected Skills     :  142 ( 53.0%)
+2026-01-05 13:46:20,190 - INFO -    • Detected Roles      :   82 ( 30.6%)
+2026-01-05 13:46:20,190 - INFO - 
+🏆 TOP 10 COMPÉTENCES DÉTECTÉES:
+2026-01-05 13:46:20,191 - INFO -    • performance         :   94 ( 35.1%)
+2026-01-05 13:46:20,191 - INFO -    • monitoring          :   16 (  6.0%)
+2026-01-05 13:46:20,191 - INFO -    • functional          :   12 (  4.5%)
+2026-01-05 13:46:20,191 - INFO -    • regression          :    8 (  3.0%)
+2026-01-05 13:46:20,191 - INFO -    • transformer         :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO -    • cybersecurity       :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO -    • javascript          :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO -    • deployment          :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO -    • classification      :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO -    • edge                :    7 (  2.6%)
+2026-01-05 13:46:20,191 - INFO - 
+🎯 TOP 10 RÔLES DÉTECTÉS:
+2026-01-05 13:46:20,191 - INFO -    • devops                        :   27 ( 10.1%)
+2026-01-05 13:46:20,191 - INFO -    • automation                    :   20 (  7.5%)
+2026-01-05 13:46:20,191 - INFO -    • backend                       :   19 (  7.1%)
+2026-01-05 13:46:20,191 - INFO -    • intelligence artificielle     :   11 (  4.1%)
+2026-01-05 13:46:20,191 - INFO -    • full stack                    :   10 (  3.7%)
+2026-01-05 13:46:20,191 - INFO -    • machine learning              :    8 (  3.0%)
+2026-01-05 13:46:20,191 - INFO -    • frontend                      :    8 (  3.0%)
+2026-01-05 13:46:20,191 - INFO -    • data science                  :    4 (  1.5%)
+2026-01-05 13:46:20,191 - INFO -    • data analyst                  :    3 (  1.1%)
+2026-01-05 13:46:20,199 - INFO -    • software developer            :    3 (  1.1%)
+2026-01-05 13:46:20,200 - INFO - 
+🔍 EXEMPLE D'OFFRE TRAITÉE:
+2026-01-05 13:46:20,203 - INFO -    • ID: 1a2a4f6cc2fa08db
+2026-01-05 13:46:20,203 - INFO -    • Source: Indeed
+2026-01-05 13:46:20,205 - INFO -    • Titre: data scientist
+2026-01-05 13:46:20,205 - INFO -    • Work_mode: None
+2026-01-05 13:46:20,205 - INFO -    • Contract_type: None
+2026-01-05 13:46:20,205 - INFO -    • Publication_date: None
+2026-01-05 13:46:20,205 - INFO -    • Compétences détectées (2): statistics, visualization
+2026-01-05 13:46:20,205 - INFO -    • Rôles détectés (3): data analyst, machine learning, data science
+2026-01-05 13:46:20,205 - INFO - 
+🎉 TRAITEMENT TERMINÉ AVEC SUCCÈS!
+2026-01-05 13:46:20,205 - INFO - 📁 Fichiers générés:
+2026-01-05 13:46:20,205 - INFO -    • C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 13:46:20,208 - INFO -    • Log ajouté à: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+
+================================================================================
+2026-01-05 14:05:45,409 - INFO - 
+📅 SESSION DU 2026-01-05 14:05:45
+
+2026-01-05 14:05:45,409 - INFO - 🚀 DÉMARRAGE DU TRAITEMENT DES OFFRES
+2026-01-05 14:05:45,414 - INFO - 📁 Dossier des données: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data
+2026-01-05 14:05:45,414 - INFO - 📁 Dossier des logs: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs
+2026-01-05 14:05:45,414 - INFO - 📄 Fichier d'entrée: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:05:45,414 - INFO - 💾 Fichier de sortie: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:05:45,414 - INFO - 📝 Fichier log: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+2026-01-05 14:05:45,414 - INFO - 
+🔍 CONFIGURATION DÉTECTION:
+2026-01-05 14:05:45,414 - INFO -    • Mots-clés IT: 217 termes
+2026-01-05 14:05:45,414 - INFO -    • Mots-clés rôles: 92 termes
+2026-01-05 14:05:45,414 - INFO - 
+📖 Chargement des données depuis C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 14:05:45,426 - INFO - ✅ 268 offres chargées
+2026-01-05 14:05:45,426 - INFO - 
+⚙️  FILTRAGE DES OFFRES...
+2026-01-05 14:05:45,426 - INFO -    • Avant filtrage: 268 offres
+2026-01-05 14:05:45,426 - INFO -    • Après filtrage: 268 offres
+2026-01-05 14:05:45,429 - INFO -    • Offres supprimées: 0
+2026-01-05 14:05:45,429 - INFO - 
+⚙️  TRAITEMENT DES OFFRES...
+2026-01-05 14:05:46,012 - INFO -    • Traité 50/268 offres...
+2026-01-05 14:05:46,374 - INFO -    • Traité 100/268 offres...
+2026-01-05 14:05:46,764 - INFO -    • Traité 150/268 offres...
+2026-01-05 14:05:47,148 - INFO -    • Traité 200/268 offres...
+2026-01-05 14:05:47,502 - INFO -    • Traité 250/268 offres...
+2026-01-05 14:05:47,633 - INFO -    • Traité 268/268 offres...
+2026-01-05 14:05:47,635 - INFO - ✅ 268 offres traitées
+2026-01-05 14:05:47,635 - INFO - 
+💾 Sauvegarde des résultats dans C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 14:05:47,697 - INFO - ✅ Fichier sauvegardé avec succès
+2026-01-05 14:05:47,697 - INFO - 
+📊 STATISTIQUES DU TRAITEMENT
+2026-01-05 14:05:47,697 - INFO - --------------------------------------------------
+2026-01-05 14:05:47,697 - INFO - 📈 INFORMATIONS GÉNÉRALES:
+2026-01-05 14:05:47,697 - INFO -    • Date: 2026-01-05 14:05:47
+2026-01-05 14:05:47,697 - INFO -    • Offres initiales: 268
+2026-01-05 14:05:47,700 - INFO -    • Offres après filtrage: 268
+2026-01-05 14:05:47,700 - INFO -    • Offres supprimées: 0
+2026-01-05 14:05:47,700 - INFO - 
+📍 RÉPARTITION PAR SOURCE:
+2026-01-05 14:05:47,700 - INFO -    • Indeed    :   67 ( 25.0%)
+2026-01-05 14:05:47,700 - INFO -    • Rekrute   :  201 ( 75.0%)
+2026-01-05 14:05:47,700 - INFO - 
+📌 STATISTIQUES INDEED (67 offres):
+2026-01-05 14:05:47,700 - INFO - 📍 Work_mode:
+2026-01-05 14:05:47,702 - INFO -    • remote    :    3 (  4.5%)
+2026-01-05 14:05:47,702 - INFO -    • hybrid    :    5 (  7.5%)
+2026-01-05 14:05:47,702 - INFO -    • on-site   :    1 (  1.5%)
+2026-01-05 14:05:47,702 - INFO -    • null      :   58 ( 86.6%)
+2026-01-05 14:05:47,702 - INFO - 
+📝 Contract_type:
+2026-01-05 14:05:47,702 - INFO -    • CDI         :   18 ( 26.9%)
+2026-01-05 14:05:47,702 - INFO -    • FREELANCE   :    1 (  1.5%)
+2026-01-05 14:05:47,702 - INFO -    • INTERIM     :    1 (  1.5%)
+2026-01-05 14:05:47,702 - INFO -    • INTERN      :   20 ( 29.9%)
+2026-01-05 14:05:47,702 - INFO -    • null        :   27 ( 40.3%)
+2026-01-05 14:05:47,702 - INFO - 
+📋 STATISTIQUES TOUTES SOURCES (268 offres):
+2026-01-05 14:05:47,706 - INFO - 📍 Champs remplis:
+2026-01-05 14:05:47,706 - INFO -    • Work Mode           :    9 (  3.4%)
+2026-01-05 14:05:47,706 - INFO -    • Contract Type       :   40 ( 14.9%)
+2026-01-05 14:05:47,706 - INFO -    • Missions Qualification:  268 (100.0%)
+2026-01-05 14:05:47,708 - INFO -    • Publication Date    :  198 ( 73.9%)
+2026-01-05 14:05:47,708 - INFO -    • Detected Skills     :  142 ( 53.0%)
+2026-01-05 14:05:47,708 - INFO -    • Detected Roles      :  255 ( 95.1%)
+2026-01-05 14:05:47,708 - INFO - 
+🏆 TOP 10 COMPÉTENCES DÉTECTÉES:
+2026-01-05 14:05:47,710 - INFO -    • performance         :   94 ( 35.1%)
+2026-01-05 14:05:47,710 - INFO -    • monitoring          :   16 (  6.0%)
+2026-01-05 14:05:47,710 - INFO -    • functional          :   12 (  4.5%)
+2026-01-05 14:05:47,710 - INFO -    • regression          :    8 (  3.0%)
+2026-01-05 14:05:47,710 - INFO -    • transformer         :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO -    • cybersecurity       :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO -    • javascript          :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO -    • deployment          :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO -    • classification      :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO -    • edge                :    7 (  2.6%)
+2026-01-05 14:05:47,712 - INFO - 
+🎯 TOP 10 RÔLES DÉTECTÉS:
+2026-01-05 14:05:47,712 - INFO -    • developpement                 :   80 ( 29.9%)
+2026-01-05 14:05:47,712 - INFO -    • qualite                       :   75 ( 28.0%)
+2026-01-05 14:05:47,712 - INFO -    • data                          :   56 ( 20.9%)
+2026-01-05 14:05:47,712 - INFO -    • business                      :   51 ( 19.0%)
+2026-01-05 14:05:47,716 - INFO -    • securite                      :   40 ( 14.9%)
+2026-01-05 14:05:47,716 - INFO -    • reporting                     :   40 ( 14.9%)
+2026-01-05 14:05:47,716 - INFO -    • development                   :   38 ( 14.2%)
+2026-01-05 14:05:47,716 - INFO -    • operations                    :   38 ( 14.2%)
+2026-01-05 14:05:47,716 - INFO -    • design                        :   33 ( 12.3%)
+2026-01-05 14:05:47,716 - INFO -    • ingenieur                     :   30 ( 11.2%)
+2026-01-05 14:05:47,716 - INFO - 
+🔍 EXEMPLE D'OFFRE TRAITÉE:
+2026-01-05 14:05:47,716 - INFO -    • ID: 1a2a4f6cc2fa08db
+2026-01-05 14:05:47,718 - INFO -    • Source: Indeed
+2026-01-05 14:05:47,718 - INFO -    • Titre: data scientist
+2026-01-05 14:05:47,718 - INFO -    • Work_mode: None
+2026-01-05 14:05:47,718 - INFO -    • Contract_type: None
+2026-01-05 14:05:47,718 - INFO -    • Publication_date: None
+2026-01-05 14:05:47,718 - INFO -    • Compétences détectées (2): statistics, visualization
+2026-01-05 14:05:47,720 - INFO -    • Rôles détectés (16): development, software, statistics, operations, intelligence, analytics, science, engineer, engineering, test, learning, machine learning, business, data, analysis, machine
+2026-01-05 14:05:47,720 - INFO - 
+🎉 TRAITEMENT TERMINÉ AVEC SUCCÈS!
+2026-01-05 14:05:47,720 - INFO - 📁 Fichiers générés:
+2026-01-05 14:05:47,720 - INFO -    • C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:05:47,720 - INFO -    • Log ajouté à: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+
+================================================================================
+2026-01-05 14:11:26,630 - INFO - 
+📅 SESSION DU 2026-01-05 14:11:26
+
+2026-01-05 14:11:26,630 - INFO - 🚀 DÉMARRAGE DU TRAITEMENT DES OFFRES
+2026-01-05 14:11:26,630 - INFO - 📁 Dossier des données: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data
+2026-01-05 14:11:26,630 - INFO - 📁 Dossier des logs: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs
+2026-01-05 14:11:26,637 - INFO - 📄 Fichier d'entrée: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:11:26,637 - INFO - 💾 Fichier de sortie: C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:11:26,637 - INFO - 📝 Fichier log: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
+2026-01-05 14:11:26,638 - INFO - 
+🔍 CONFIGURATION DÉTECTION:
+2026-01-05 14:11:26,638 - INFO -    • Mots-clés IT: 217 termes
+2026-01-05 14:11:26,638 - INFO -    • Mots-clés rôles: 73 termes
+2026-01-05 14:11:26,638 - INFO - 
+📖 Chargement des données depuis C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 14:11:26,671 - INFO - ✅ 268 offres chargées
+2026-01-05 14:11:26,671 - INFO - 
+⚙️  FILTRAGE DES OFFRES...
+2026-01-05 14:11:26,671 - INFO -    • Avant filtrage: 268 offres
+2026-01-05 14:11:26,671 - INFO -    • Après filtrage: 268 offres
+2026-01-05 14:11:26,671 - INFO -    • Offres supprimées: 0
+2026-01-05 14:11:26,671 - INFO - 
+⚙️  TRAITEMENT DES OFFRES...
+2026-01-05 14:11:27,227 - INFO -    • Traité 50/268 offres...
+2026-01-05 14:11:27,558 - INFO -    • Traité 100/268 offres...
+2026-01-05 14:11:27,903 - INFO -    • Traité 150/268 offres...
+2026-01-05 14:11:28,230 - INFO -    • Traité 200/268 offres...
+2026-01-05 14:11:28,602 - INFO -    • Traité 250/268 offres...
+2026-01-05 14:11:28,714 - INFO -    • Traité 268/268 offres...
+2026-01-05 14:11:28,716 - INFO - ✅ 268 offres traitées
+2026-01-05 14:11:28,716 - INFO - 
+💾 Sauvegarde des résultats dans C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json...
+2026-01-05 14:11:28,740 - INFO - ✅ Fichier sauvegardé avec succès
+2026-01-05 14:11:28,740 - INFO - 
+📊 STATISTIQUES DU TRAITEMENT
+2026-01-05 14:11:28,740 - INFO - --------------------------------------------------
+2026-01-05 14:11:28,740 - INFO - 📈 INFORMATIONS GÉNÉRALES:
+2026-01-05 14:11:28,740 - INFO -    • Date: 2026-01-05 14:11:28
+2026-01-05 14:11:28,740 - INFO -    • Offres initiales: 268
+2026-01-05 14:11:28,740 - INFO -    • Offres après filtrage: 268
+2026-01-05 14:11:28,740 - INFO -    • Offres supprimées: 0
+2026-01-05 14:11:28,740 - INFO - 
+📍 RÉPARTITION PAR SOURCE:
+2026-01-05 14:11:28,740 - INFO -    • Indeed    :   67 ( 25.0%)
+2026-01-05 14:11:28,740 - INFO -    • Rekrute   :  201 ( 75.0%)
+2026-01-05 14:11:28,744 - INFO - 
+📌 STATISTIQUES INDEED (67 offres):
+2026-01-05 14:11:28,744 - INFO - 📍 Work_mode:
+2026-01-05 14:11:28,744 - INFO -    • remote    :    3 (  4.5%)
+2026-01-05 14:11:28,744 - INFO -    • hybrid    :    5 (  7.5%)
+2026-01-05 14:11:28,744 - INFO -    • on-site   :    1 (  1.5%)
+2026-01-05 14:11:28,744 - INFO -    • null      :   58 ( 86.6%)
+2026-01-05 14:11:28,746 - INFO - 
+📝 Contract_type:
+2026-01-05 14:11:28,746 - INFO -    • CDI         :   18 ( 26.9%)
+2026-01-05 14:11:28,746 - INFO -    • FREELANCE   :    1 (  1.5%)
+2026-01-05 14:11:28,748 - INFO -    • INTERIM     :    1 (  1.5%)
+2026-01-05 14:11:28,748 - INFO -    • INTERN      :   20 ( 29.9%)
+2026-01-05 14:11:28,748 - INFO -    • null        :   27 ( 40.3%)
+2026-01-05 14:11:28,748 - INFO - 
+📋 STATISTIQUES TOUTES SOURCES (268 offres):
+2026-01-05 14:11:28,748 - INFO - 📍 Champs remplis:
+2026-01-05 14:11:28,748 - INFO -    • Work Mode           :    9 (  3.4%)
+2026-01-05 14:11:28,749 - INFO -    • Contract Type       :   40 ( 14.9%)
+2026-01-05 14:11:28,749 - INFO -    • Missions Qualification:  268 (100.0%)
+2026-01-05 14:11:28,749 - INFO -    • Publication Date    :  198 ( 73.9%)
+2026-01-05 14:11:28,749 - INFO -    • Detected Skills     :  142 ( 53.0%)
+2026-01-05 14:11:28,749 - INFO -    • Detected Roles      :  252 ( 94.0%)
+2026-01-05 14:11:28,753 - INFO - 
+🏆 TOP 10 COMPÉTENCES DÉTECTÉES:
+2026-01-05 14:11:28,753 - INFO -    • performance         :   94 ( 35.1%)
+2026-01-05 14:11:28,753 - INFO -    • monitoring          :   16 (  6.0%)
+2026-01-05 14:11:28,753 - INFO -    • functional          :   12 (  4.5%)
+2026-01-05 14:11:28,753 - INFO -    • regression          :    8 (  3.0%)
+2026-01-05 14:11:28,753 - INFO -    • transformer         :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO -    • cybersecurity       :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO -    • javascript          :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO -    • deployment          :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO -    • classification      :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO -    • edge                :    7 (  2.6%)
+2026-01-05 14:11:28,753 - INFO - 
+🎯 TOP 10 RÔLES DÉTECTÉS:
+2026-01-05 14:11:28,753 - INFO -    • developpement                 :   80 ( 29.9%)
+2026-01-05 14:11:28,753 - INFO -    • qualite                       :   75 ( 28.0%)
+2026-01-05 14:11:28,753 - INFO -    • data                          :   56 ( 20.9%)
+2026-01-05 14:11:28,753 - INFO -    • business                      :   51 ( 19.0%)
+2026-01-05 14:11:28,753 - INFO -    • securite                      :   40 ( 14.9%)
+2026-01-05 14:11:28,760 - INFO -    • reporting                     :   40 ( 14.9%)
+2026-01-05 14:11:28,760 - INFO -    • development                   :   38 ( 14.2%)
+2026-01-05 14:11:28,760 - INFO -    • operations                    :   38 ( 14.2%)
+2026-01-05 14:11:28,761 - INFO -    • design                        :   33 ( 12.3%)
+2026-01-05 14:11:28,761 - INFO -    • ingenieur                     :   30 ( 11.2%)
+2026-01-05 14:11:28,761 - INFO - 
+🔍 EXEMPLE D'OFFRE TRAITÉE:
+2026-01-05 14:11:28,762 - INFO -    • ID: 1a2a4f6cc2fa08db
+2026-01-05 14:11:28,762 - INFO -    • Source: Indeed
+2026-01-05 14:11:28,762 - INFO -    • Titre: data scientist
+2026-01-05 14:11:28,762 - INFO -    • Work_mode: None
+2026-01-05 14:11:28,762 - INFO -    • Contract_type: None
+2026-01-05 14:11:28,762 - INFO -    • Publication_date: None
+2026-01-05 14:11:28,762 - INFO -    • Compétences détectées (2): statistics, visualization
+2026-01-05 14:11:28,762 - INFO -    • Rôles détectés (16): statistics, machine, analytics, analysis, learning, development, intelligence, engineer, business, test, data, science, software, machine learning, operations, engineering
+2026-01-05 14:11:28,762 - INFO - 
+🎉 TRAITEMENT TERMINÉ AVEC SUCCÈS!
+2026-01-05 14:11:28,766 - INFO - 📁 Fichiers générés:
+2026-01-05 14:11:28,766 - INFO -    • C:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\data\jobs_uniformised.json
+2026-01-05 14:11:28,766 - INFO -    • Log ajouté à: c:\Users\AFKIR\OneDrive\Bureau\veille_scientifique\jobIntelligent\logs\cleaning.log
